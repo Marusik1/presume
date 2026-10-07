@@ -3,9 +3,9 @@ const path = require('path');
 
 const siteRoot = path.resolve(__dirname, '..', 'static_site');
 const faviconLinks = [
-  '<link rel="icon" href="/favicon.svg" type="image/svg+xml">',
-  '<link rel="alternate icon" href="/favicon.ico" sizes="any">',
-  '<link rel="apple-touch-icon" href="/apple-touch-icon.png">',
+  '<link rel="icon" href="/favicon-readable-1.svg" type="image/svg+xml">',
+  '<link rel="alternate icon" href="/favicon-readable-1.ico" sizes="any">',
+  '<link rel="apple-touch-icon" href="/apple-touch-icon-readable-1.png">',
 ].join('\n');
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
@@ -30,9 +30,9 @@ const htmlFiles = walk(siteRoot).filter((file) => file.endsWith('.html'));
 for (const file of htmlFiles) {
   let html = fs.readFileSync(file, 'utf8');
   html = html
-    .replace(/\n?\s*<link rel="icon" href="\/favicon\.svg" type="image\/svg\+xml">\s*/g, '\n')
-    .replace(/\n?\s*<link rel="alternate icon" href="\/favicon\.ico" sizes="any">\s*/g, '\n')
-    .replace(/\n?\s*<link rel="apple-touch-icon" href="\/apple-touch-icon\.png">\s*/g, '\n');
+    .replace(/\n?\s*<link rel="icon" href="\/favicon(?:-readable-1)?\.svg(?:\?[^"]*)?" type="image\/svg\+xml">\s*/g, '\n')
+    .replace(/\n?\s*<link rel="alternate icon" href="\/favicon(?:-readable-1)?\.ico(?:\?[^"]*)?" sizes="any">\s*/g, '\n')
+    .replace(/\n?\s*<link rel="apple-touch-icon" href="\/apple-touch-icon(?:-readable-1)?\.png(?:\?[^"]*)?">\s*/g, '\n');
 
   if (html.includes('</head>')) {
     html = html.replace('</head>', `${faviconLinks}\n</head>`);
