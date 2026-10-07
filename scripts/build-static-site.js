@@ -111,12 +111,11 @@ async function copyDir(src, dest, allowedExts = null) {
 async function writeStaticSupportFiles() {
   const htaccess = [
     'Options -Indexes',
+    'DirectoryIndex index.html',
     'AddDefaultCharset UTF-8',
     'AddType application/pdf .pdf',
     '<IfModule mod_rewrite.c>',
     'RewriteEngine On',
-    'RewriteCond %{HTTPS} !=on',
-    'RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]',
     'RewriteCond %{REQUEST_FILENAME} !-f',
     'RewriteCond %{REQUEST_FILENAME} !-d',
     'RewriteRule ^(.+)$ /$1/ [R=301,L]',
