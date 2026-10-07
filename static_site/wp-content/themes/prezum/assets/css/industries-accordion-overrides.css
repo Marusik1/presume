@@ -1,0 +1,9 @@
+/* The generic internal-page hero is replaced by the industries accordion page header. */
+body:has(.industries-accordion-page) .internal-hero {
+    display: none;
+}
+
+/* Author styles have precedence over the browser's [hidden] rule. */
+.industries-accordion__panel[hidden] {
+    display: none;
+}

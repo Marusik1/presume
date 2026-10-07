@@ -1,0 +1,10 @@
+/* Override the legacy generic service rule only inside the new page layout. */
+.service-page > .service-page__hero,
+.service-page > .service-page__section,
+.service-page > .service-page__final {
+    max-width: none;
+}
+
+.service-page a.service-page__button {
+    color: #fff;
+}

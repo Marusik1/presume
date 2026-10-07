@@ -1,0 +1,38 @@
+# EPIC-00: donor installation and archives are read-only evidence, never Git inputs.
+/public_html/
+/public_html.zip
+/migration/raw-backups/
+
+# Secrets and deployment-local configuration.
+.env*
+wp-config.php
+*.pem
+*.key
+
+# Raw database exports and restorable archives.
+*.sql
+*.sql.gz
+*.sql.bz2
+*.dump
+*.bak
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tgz
+*.tbz
+*.tbz2
+*.txz
+*.bz2
+*.xz
+
+# Runtime output, caches, logs, and local Docker volumes.
+logs/
+cache/
+*.log
+docker/runtime-volumes/
+docker/**/volumes/
+
+# Only explicitly reviewed files are staged during migration work.
