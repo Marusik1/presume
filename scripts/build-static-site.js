@@ -48,6 +48,26 @@ function pageOutputPath(route) {
   return path.join(OUT_DIR, route.replace(/^\/+/, ''), 'index.html');
 }
 
+function xmlEscape(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+async function sitemapEntry(route) {
+  const stats = await fs.stat(pageOutputPath(route));
+  const lastmod = stats.mtime.toISOString().slice(0, 10);
+  return [
+    '  <url>',
+    `    <loc>${xmlEscape(`https://prezum.ru${route}`)}</loc>`,
+    `    <lastmod>${lastmod}</lastmod>`,
+    '  </url>',
+  ].join('\n');
+}
+
 function rewriteHtml(html) {
   let out = html;
   out = out.replaceAll(ORIGIN, '');
@@ -226,7 +246,7 @@ async function main() {
   await copyDir(path.join(THEME_SRC, 'images'), path.join(THEME_OUT, 'images'));
   await copyDir(path.join(THEME_SRC, 'js'), path.join(THEME_OUT, 'js'));
 
-  const sitemapUrls = [...seen].sort().map((route) => `  <url><loc>https://prezum.ru${route}</loc></url>`).join('\n');
+  const sitemapUrls = (await Promise.all([...seen].sort().map(sitemapEntry))).join('\n');
   await fs.writeFile(path.join(OUT_DIR, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls}\n</urlset>\n`, 'utf8');
   await writeStaticSupportFiles();
 
