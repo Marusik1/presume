@@ -8,14 +8,6 @@ const faviconLinks = [
   '<link rel="apple-touch-icon" href="/apple-touch-icon-v3.png">',
 ].join('\n');
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="10" fill="#f8f5f0"/>
-  <path d="M14 12h36v8h-5v32h5v8H14v-8h5V20h-5z" fill="#b51212"/>
-  <path d="M26 20h12v32H26z" fill="#f8f5f0"/>
-  <path d="M21 12h22v8H21zM21 52h22v8H21z" fill="#b51212"/>
-</svg>
-`;
-
 function walk(dir) {
   const entries = fs.readdirSync(dir, { withFileTypes: true });
   return entries.flatMap((entry) => {
@@ -23,8 +15,6 @@ function walk(dir) {
     return entry.isDirectory() ? walk(fullPath) : [fullPath];
   });
 }
-
-fs.writeFileSync(path.join(siteRoot, 'favicon.svg'), svg, 'utf8');
 
 const htmlFiles = walk(siteRoot).filter((file) => file.endsWith('.html'));
 for (const file of htmlFiles) {

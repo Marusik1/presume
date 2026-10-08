@@ -51,8 +51,18 @@ for ($y = 0; $y -lt $temp.Height; $y++) {
 
 $graphics.DrawImage($temp, $drawX, $drawY, $drawWidth, $drawHeight)
 
-$pngNames = @('apple-touch-icon.png', 'apple-touch-icon-v3.png')
-$icoNames = @('favicon.ico', 'favicon-v3.ico')
+$pngNames = @(
+  'apple-touch-icon.png',
+  'apple-touch-icon-v2.png',
+  'apple-touch-icon-v3.png',
+  'apple-touch-icon-readable-1.png'
+)
+$icoNames = @(
+  'favicon.ico',
+  'favicon-v2.ico',
+  'favicon-v3.ico',
+  'favicon-readable-1.ico'
+)
 
 foreach ($name in $pngNames) {
   $bitmap.Save((Join-Path $siteRoot $name), [System.Drawing.Imaging.ImageFormat]::Png)
