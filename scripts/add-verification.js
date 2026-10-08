@@ -3,6 +3,7 @@ const path = require('path');
 
 const siteRoot = path.resolve(__dirname, '..', 'static_site');
 const googleVerification = 'PCpacjlfKBw4yfxN6JqVD-3mdhBYJDnHCQTfc6NKor8';
+const yandexMetaVerification = 'eea6f8155cb7e276';
 const yandexVerification = 'e788f55e5fef0d4c';
 const gaId = process.env.PREZUM_GA_ID || '';
 
@@ -17,6 +18,7 @@ function walk(dir) {
 function stripExisting(html) {
   return html
     .replace(/\n?\s*<meta name="google-site-verification" content="[^"]*"\s*\/?>\s*/gi, '\n')
+    .replace(/\n?\s*<meta name="yandex-verification" content="[^"]*"\s*\/?>\s*/gi, '\n')
     .replace(/\n?\s*<script async src="https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=[^"]*"><\/script>\s*/gi, '\n')
     .replace(/\n?\s*<script>\s*window\.dataLayer = window\.dataLayer \|\| \[\];[\s\S]*?gtag\('config', '[^']*'\);[\s\S]*?<\/script>\s*/gi, '\n');
 }
@@ -36,6 +38,7 @@ function analyticsSnippet(id) {
 
 const verificationMarkup = [
   `<meta name="google-site-verification" content="${googleVerification}" />`,
+  `<meta name="yandex-verification" content="${yandexMetaVerification}" />`,
   analyticsSnippet(gaId),
 ].filter(Boolean).join('\n');
 
