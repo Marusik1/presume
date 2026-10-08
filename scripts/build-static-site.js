@@ -163,7 +163,7 @@ async function writeStaticSupportFiles() {
   const robots = [
     'User-agent: *',
     'Allow: /',
-    'Sitemap: /sitemap.xml',
+    'Sitemap: https://prezum.ru/sitemap.xml',
     '',
   ].join('\n');
   await fs.writeFile(path.join(OUT_DIR, 'robots.txt'), robots, 'utf8');
