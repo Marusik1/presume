@@ -7,3 +7,115 @@ body:has(.industries-accordion-page) .internal-hero {
 .industries-accordion__panel[hidden] {
     display: none;
 }
+
+.industries-special {
+    margin: 42px 0 52px;
+    padding: 34px 38px 38px;
+    border: 1px solid rgba(176, 25, 25, .32);
+    background:
+        linear-gradient(135deg, rgba(176, 25, 25, .075), rgba(248, 245, 240, 0) 42%),
+        rgba(255, 252, 247, .62);
+}
+
+.industries-special__head {
+    display: grid;
+    grid-template-columns: minmax(220px, .42fr) minmax(280px, .58fr);
+    gap: 18px 44px;
+    align-items: end;
+    padding-bottom: 26px;
+    border-bottom: 1px solid rgba(44, 40, 36, .16);
+}
+
+.industries-special__head p,
+.industries-special__card p {
+    margin: 0;
+    color: #b51212;
+    font-size: 12px;
+    line-height: 1.35;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.industries-special__head h2 {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(32px, 4vw, 52px);
+    line-height: .98;
+    font-weight: 400;
+}
+
+.industries-special__head div {
+    max-width: 540px;
+    color: rgba(31, 31, 31, .72);
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.industries-special__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    margin-top: 24px;
+    background: rgba(44, 40, 36, .16);
+}
+
+.industries-special__card {
+    display: grid;
+    min-height: 260px;
+    padding: 28px;
+    background: #f8f5f0;
+    color: inherit;
+    text-decoration: none;
+    transition: background .2s ease, color .2s ease;
+}
+
+.industries-special__card:hover {
+    background: #fffaf3;
+}
+
+.industries-special__card span {
+    color: #b51212;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.industries-special__card h3 {
+    max-width: 540px;
+    margin: 20px 0 12px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(26px, 3vw, 38px);
+    line-height: 1.05;
+    font-weight: 400;
+}
+
+.industries-special__card div {
+    max-width: 560px;
+    color: rgba(31, 31, 31, .68);
+    font-size: 15px;
+    line-height: 1.55;
+}
+
+.industries-special__card b {
+    align-self: end;
+    margin-top: 24px;
+    color: #b51212;
+    font-size: 14px;
+}
+
+@media (max-width: 760px) {
+    .industries-special {
+        margin: 30px 0 38px;
+        padding: 24px 18px;
+    }
+
+    .industries-special__head,
+    .industries-special__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .industries-special__card {
+        min-height: 0;
+        padding: 22px 18px;
+    }
+}
