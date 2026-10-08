@@ -68,6 +68,27 @@ foreach ($name in $pngNames) {
   $bitmap.Save((Join-Path $siteRoot $name), [System.Drawing.Imaging.ImageFormat]::Png)
 }
 
+$faviconSize = 120
+$faviconBitmap = New-Object System.Drawing.Bitmap $faviconSize, $faviconSize
+$faviconGraphics = [System.Drawing.Graphics]::FromImage($faviconBitmap)
+$faviconGraphics.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
+$faviconGraphics.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
+$faviconGraphics.PixelOffsetMode = [System.Drawing.Drawing2D.PixelOffsetMode]::HighQuality
+$faviconGraphics.DrawImage($bitmap, 0, 0, $faviconSize, $faviconSize)
+
+$favicon120Path = Join-Path $siteRoot 'favicon-120.png'
+$faviconPngPath = Join-Path $siteRoot 'favicon.png'
+$faviconBitmap.Save($favicon120Path, [System.Drawing.Imaging.ImageFormat]::Png)
+$faviconBitmap.Save($faviconPngPath, [System.Drawing.Imaging.ImageFormat]::Png)
+$favicon120Bytes = [System.IO.File]::ReadAllBytes($favicon120Path)
+$favicon120Base64 = [Convert]::ToBase64String($favicon120Bytes)
+$faviconSvg = @"
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <image href="data:image/png;base64,$favicon120Base64" width="120" height="120"/>
+</svg>
+"@
+[System.IO.File]::WriteAllText((Join-Path $siteRoot 'favicon.svg'), $faviconSvg, [System.Text.Encoding]::UTF8)
+
 $memory = New-Object System.IO.MemoryStream
 $bitmap.Save($memory, [System.Drawing.Imaging.ImageFormat]::Png)
 $pngBytes = $memory.ToArray()
@@ -93,6 +114,8 @@ foreach ($name in $icoNames) {
 
 $graphics.Dispose()
 $bitmap.Dispose()
+$faviconGraphics.Dispose()
+$faviconBitmap.Dispose()
 $temp.Dispose()
 $sourceImage.Dispose()
 
