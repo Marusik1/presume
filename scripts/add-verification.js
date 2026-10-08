@@ -42,8 +42,8 @@ const verificationMarkup = [
 const htmlFiles = walk(siteRoot).filter((file) => file.endsWith('.html'));
 for (const file of htmlFiles) {
   let html = stripExisting(fs.readFileSync(file, 'utf8'));
-  if (html.includes('</head>')) {
-    html = html.replace('</head>', `${verificationMarkup}\n</head>`);
+  if (/<head[^>]*>/i.test(html)) {
+    html = html.replace(/<head[^>]*>/i, (match) => `${match}${verificationMarkup}\n`);
     fs.writeFileSync(file, html, 'utf8');
   }
 }
