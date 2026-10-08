@@ -223,9 +223,10 @@ body:has(.materials-page) .internal-hero {
 
 .materials-item > div {
 	grid-area: excerpt;
+	display: block;
+	overflow: visible;
 	margin-top: 10px;
 	font-size: 14px;
-	-webkit-line-clamp: 2;
 }
 
 .materials-item__link {
