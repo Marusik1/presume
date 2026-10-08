@@ -3,9 +3,9 @@ const path = require('path');
 
 const siteRoot = path.resolve(__dirname, '..', 'static_site');
 const faviconLinks = [
-  '<link rel="shortcut icon" href="/favicon-v2.ico" type="image/x-icon">',
-  '<link rel="icon" href="/favicon-v2.ico" sizes="any">',
-  '<link rel="apple-touch-icon" href="/apple-touch-icon-v2.png">',
+  '<link rel="shortcut icon" href="/favicon-v3.ico" type="image/x-icon">',
+  '<link rel="icon" href="/favicon-v3.ico" sizes="any">',
+  '<link rel="apple-touch-icon" href="/apple-touch-icon-v3.png">',
 ].join('\n');
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
