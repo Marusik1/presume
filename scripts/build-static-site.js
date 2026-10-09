@@ -176,7 +176,14 @@ async function writeStaticSupportFiles() {
 
   const robots = [
     'User-agent: *',
+    'Disallow: /send.php',
+    'Disallow: /wp-admin/',
+    'Disallow: /wp-login.php',
+    'Disallow: /xmlrpc.php',
     'Allow: /',
+    'Allow: /wp-content/themes/prezum/assets/',
+    'Allow: /wp-content/themes/prezum/images/',
+    'Clean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&yclid&gclid&fbclid&from&ref /',
     'Sitemap: https://prezum.ru/sitemap.xml',
     '',
   ].join('\n');
