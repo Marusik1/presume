@@ -603,7 +603,7 @@
 }
 
 .prezum-proof .prezum-shell {
-	width: min(1280px, calc(100% - 64px));
+	width: min(1760px, calc(100% - 56px));
 }
 
 .prezum-proof-grid {
