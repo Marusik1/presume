@@ -120,8 +120,8 @@ body.prezum-home{margin:0;background:var(--prezum-background);color:var(--prezum
 @media(min-width:801px){
 	.prezum-home .prezum-header{position:absolute;top:0;right:0;left:0;height:124px;background:linear-gradient(180deg,rgba(16,12,10,.72),rgba(16,12,10,.18));border-top:0;box-shadow:none;color:#fff}
 	.prezum-home .prezum-top{height:78px}
-	.prezum-home .prezum-logo{display:inline-flex;align-items:center;min-height:54px;padding:5px 14px 5px 10px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.14);box-shadow:none;backdrop-filter:blur(8px)}
-	.prezum-home .prezum-logo img{width:252px;filter:drop-shadow(0 1px 8px rgba(0,0,0,.38))}
+	.prezum-home .prezum-logo{display:inline-flex;align-items:center;min-height:54px;padding:0;border:0;background:transparent;box-shadow:none;backdrop-filter:none}
+	.prezum-home .prezum-logo img{width:252px;filter:drop-shadow(0 2px 10px rgba(0,0,0,.72))}
 	.prezum-home .prezum-phone{color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.32)}
 	.prezum-home .prezum-head-actions .prezum-button{box-shadow:0 10px 24px rgba(0,0,0,.18)}
 	.prezum-home .prezum-lang,.prezum-home .prezum-lang a{color:rgba(255,255,255,.78)}
