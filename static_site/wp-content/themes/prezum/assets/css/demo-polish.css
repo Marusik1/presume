@@ -1604,6 +1604,75 @@
 		width: 190px;
 	}
 
+	.prezum-home .prezum-header {
+		position: relative;
+		z-index: 30;
+		box-shadow: 0 1px 0 #e7d8d6;
+	}
+
+	.prezum-home .prezum-menu-toggle {
+		width: 44px;
+		height: 44px;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		border: 1px solid transparent;
+		border-radius: 4px;
+		color: #202020;
+		background: transparent;
+		line-height: 1;
+		cursor: pointer;
+	}
+
+	.prezum-home .prezum-menu-toggle[aria-expanded="true"] {
+		border-color: #d9d4cf;
+		background: #f7f4f1;
+		color: #c51f28;
+	}
+
+	.prezum-home .prezum-nav {
+		top: 77px;
+		z-index: 35;
+		border-top: 1px solid #e7d8d6;
+		border-bottom: 1px solid #d9d4cf;
+		background: #fff;
+		box-shadow: 0 16px 32px rgba(32, 32, 32, .12);
+	}
+
+	.prezum-home .prezum-nav.open {
+		display: block;
+	}
+
+	.prezum-home .prezum-nav .prezum-shell {
+		width: 100%;
+		padding: 0 14px;
+		background: #fff;
+	}
+
+	.prezum-home .prezum-nav a {
+		height: 44px;
+		padding: 0 0;
+		border-bottom: 1px solid #eee4e2;
+		color: #202020;
+		font-size: 14px;
+		line-height: 1;
+		background: #fff;
+	}
+
+	.prezum-home .prezum-nav a:last-child {
+		border-bottom: 0;
+	}
+
+	.prezum-home .prezum-nav a.active {
+		color: #c51f28;
+	}
+
+	.prezum-home .prezum-nav a.active:after {
+		right: auto;
+		bottom: 0;
+		width: 64px;
+	}
+
 	.prezum-media-marquee {
 		width: 100%;
 	}

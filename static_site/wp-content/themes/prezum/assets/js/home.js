@@ -1,6 +1,9 @@
 (function(){
  var toggle=document.querySelector('.prezum-menu-toggle'), nav=document.querySelector('.prezum-nav');
- if(toggle&&nav)toggle.addEventListener('click',function(){var open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));nav.classList.toggle('open',!open)});
+ if(toggle&&nav){
+  toggle.addEventListener('click',function(){var open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));nav.classList.toggle('open',!open)});
+  nav.addEventListener('click',function(event){if(event.target.closest('a')){toggle.setAttribute('aria-expanded','false');nav.classList.remove('open')}});
+ }
  var mediaButton=document.querySelector('.prezum-media-more'),mediaDialog=document.querySelector('.prezum-media-dialog');if(mediaButton&&mediaDialog){var closeMedia=function(){mediaDialog.hidden=true;mediaButton.setAttribute('aria-expanded','false');mediaButton.focus()};mediaButton.addEventListener('click',function(){mediaDialog.hidden=false;mediaButton.setAttribute('aria-expanded','true');mediaDialog.querySelector('.prezum-media-dialog__close').focus()});mediaDialog.querySelectorAll('[data-media-close]').forEach(function(button){button.addEventListener('click',closeMedia)});document.addEventListener('keydown',function(event){if(event.key==='Escape'&&!mediaDialog.hidden)closeMedia()})}
  var contactPanel=document.getElementById('contact-panel'),lastContactTrigger=null;
  function openContact(event){if(event)event.preventDefault();if(!contactPanel)return;lastContactTrigger=document.activeElement;document.documentElement.classList.add('prezum-modal-open');if(typeof contactPanel.showModal==='function'){contactPanel.showModal()}else{contactPanel.setAttribute('open','open')}var first=contactPanel.querySelector('a,button,input,textarea');if(first)first.focus()}
