@@ -77,7 +77,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </header><main>
 <section class="internal-hero" style="background-image:linear-gradient(90deg,rgba(24,13,11,.92),rgba(24,13,11,.42)),url('/wp-content/themes/prezum/assets/images/home/courtroom.jpg')"><div class="internal-shell"><p class="internal-crumbs"><a href="/">Главная</a> / Статьи и материалы</p><h1>Статьи и материалы</h1><p>Практические разъяснения по правовым вопросам для частных лиц и бизнеса.</p></div></section>
 <section class="internal-page"><div class="internal-shell">
-<section class="materials-page" aria-labelledby="materials-title">
+<section class="materials-page" aria-labelledby="materials-title" data-materials>
 	<header class="materials-page__header">
 		<p>МАТЕРИАЛЫ</p>
 		<h1 id="materials-title">Материалы</h1>
@@ -85,14 +85,16 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	</header>
 
 	<nav class="materials-page__filters" aria-label="Темы материалов">
-		<button class="is-active" type="button" aria-pressed="true">Все материалы</button>
-		<button type="button" aria-pressed="false">Семья и дети</button>
-		<button type="button" aria-pressed="false">Уголовные дела</button>
-		<button type="button" aria-pressed="false">Недвижимость</button>
-		<button type="button" aria-pressed="false">Гражданские споры</button>
-		<button type="button" aria-pressed="false">Бизнес и арбитраж</button>
-		<button type="button" aria-pressed="false">Страховые споры</button>
+		<button class="is-active" type="button" aria-pressed="true" data-material-filter="all">Все материалы</button>
+		<button type="button" aria-pressed="false" data-material-filter="Семья и дети">Семья и дети</button>
+		<button type="button" aria-pressed="false" data-material-filter="Уголовные дела">Уголовные дела</button>
+		<button type="button" aria-pressed="false" data-material-filter="Недвижимость">Недвижимость</button>
+		<button type="button" aria-pressed="false" data-material-filter="Гражданские споры">Гражданские споры</button>
+		<button type="button" aria-pressed="false" data-material-filter="Бизнес и арбитраж">Бизнес и арбитраж</button>
+		<button type="button" aria-pressed="false" data-material-filter="Страховые споры">Страховые споры</button>
 	</nav>
+
+	<div class="materials-page__tools"><label><span>Поиск по публикациям</span><input type="search" data-material-search placeholder="Введите тему, статью или ситуацию"></label><p data-material-count></p></div>
 
 					<article class="materials-feature">
 			<a class="materials-feature__image" href="/materialy/alimenty-kak-podgotovitsya/" aria-label="Алименты: как подготовиться к обращению в суд">
@@ -106,8 +108,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 			</div>
 		</article>
 	
-	<div class="materials-list" aria-label="Список материалов">
-								<article class="materials-item">
+	<div class="materials-list" aria-label="Список материалов" data-material-list>
+								<article class="materials-item" data-material-item data-material-category="Гражданские споры" data-material-text="гражданские споры досудебная претензия: когда она нужна и как правильно её направить когда необходимо направлять досудебную претензию перед обращением в суд, что в ней указать, сколько ждать ответа и как подтвердить соблюдение претензионного порядка.">
 				<a class="materials-item__image " href="/materialy/dosudebnaya-pretenziya-kogda-nuzhna/" aria-label="Досудебная претензия: когда она нужна и как правильно её направить">
 					<img src="/wp-content/themes/prezum/assets/images/materials/organic/02-dosudebnaya-pretenziya.jpg" loading="lazy" decoding="async" width="360" height="240" alt="Подписание досудебной претензии перед обращением в суд">				</a>
 				<p>Гражданские споры</p>
@@ -115,7 +117,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div>Когда необходимо направлять досудебную претензию перед обращением в суд, что в ней указать, сколько ждать ответа и как подтвердить соблюдение претензионного порядка.</div>
 				<a class="materials-item__link" href="/materialy/dosudebnaya-pretenziya-kogda-nuzhna/">Читать →</a>
 			</article>
-								<article class="materials-item">
+								<article class="materials-item" data-material-item data-material-category="Уголовные дела" data-material-text="уголовные дела что делать при задержании: права задержанного и помощь адвоката что делать, если задержала полиция: права задержанного, сроки задержания, право на адвоката и уведомление близких, правила подписания протокола и первые действия после задержания.">
 				<a class="materials-item__image " href="/materialy/chto-delat-pri-zaderzhanii/" aria-label="Что делать при задержании: права задержанного и помощь адвоката">
 					<img src="/wp-content/themes/prezum/assets/images/materials/organic/03-zaderzhanie.jpg" loading="lazy" decoding="async" width="360" height="240" alt="Крупный план человека в наручниках">				</a>
 				<p>Уголовные дела</p>
@@ -123,7 +125,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div>Что делать, если задержала полиция: права задержанного, сроки задержания, право на адвоката и уведомление близких, правила подписания протокола и первые действия после задержания.</div>
 				<a class="materials-item__link" href="/materialy/chto-delat-pri-zaderzhanii/">Читать →</a>
 			</article>
-								<article class="materials-item">
+								<article class="materials-item" data-material-item data-material-category="Недвижимость" data-material-text="недвижимость проверка договора по недвижимости: что важно проверить до подписания что проверить в договоре купли-продажи квартиры или другой недвижимости: собственника, егрн, обременения, историю объекта, цену и порядок расчётов. когда нужна помощь юриста.">
 				<a class="materials-item__image " href="/materialy/proverka-dogovora-po-nedvizhimosti/" aria-label="Проверка договора по недвижимости: что важно проверить до подписания">
 					<img src="/wp-content/themes/prezum/assets/images/materials/organic/04-proverka-nedvizhimosti.jpg" loading="lazy" decoding="async" width="360" height="240" alt="Деревянный дом, ключи и договор на столе">				</a>
 				<p>Недвижимость</p>
@@ -131,7 +133,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div>Что проверить в договоре купли-продажи квартиры или другой недвижимости: собственника, ЕГРН, обременения, историю объекта, цену и порядок расчётов. Когда нужна помощь юриста.</div>
 				<a class="materials-item__link" href="/materialy/proverka-dogovora-po-nedvizhimosti/">Читать →</a>
 			</article>
-								<article class="materials-item">
+								<article class="materials-item" data-material-item data-material-category="Гражданские споры" data-material-text="гражданские споры как вернуть деньги по расписке: порядок взыскания долга если срок возврата денег по расписке прошёл, важно правильно зафиксировать требование, рассчитать сумму долга и не пропустить срок обращения в суд.">
 				<a class="materials-item__image " href="/materialy/dolg-po-raspiske-kak-vernut-dengi/" aria-label="Как вернуть деньги по расписке: порядок взыскания долга">
 					<img src="/wp-content/themes/prezum/assets/images/materials/organic/05-dolg-po-raspiske.jpg" loading="lazy" decoding="async" width="360" height="240" alt="Документ о займе на столе — иллюстрация к статье о взыскании долга по расписке">				</a>
 				<p>Гражданские споры</p>
@@ -139,7 +141,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div>Если срок возврата денег по расписке прошёл, важно правильно зафиксировать требование, рассчитать сумму долга и не пропустить срок обращения в суд.</div>
 				<a class="materials-item__link" href="/materialy/dolg-po-raspiske-kak-vernut-dengi/">Читать →</a>
 			</article>
-								<article class="materials-item">
+								<article class="materials-item" data-material-item data-material-category="Гражданские споры" data-material-text="гражданские споры как взыскать долг, если нет расписки отсутствие расписки ещё не означает, что долг невозможно взыскать. ключевой вопрос — чем подтвердить передачу денег и обязанность их вернуть.">
 				<a class="materials-item__image " href="/materialy/kak-vzyskat-dolg-bez-raspiski/" aria-label="Как взыскать долг, если нет расписки">
 					<img src="/wp-content/themes/prezum/assets/images/materials/organic/06-dolg-bez-raspiski.jpg" loading="lazy" decoding="async" width="360" height="240" alt="Люди изучают финансовые документы — иллюстрация к статье о взыскании долга без расписки">				</a>
 				<p>Гражданские споры</p>
@@ -147,7 +149,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div>Отсутствие расписки ещё не означает, что долг невозможно взыскать. Ключевой вопрос — чем подтвердить передачу денег и обязанность их вернуть.</div>
 				<a class="materials-item__link" href="/materialy/kak-vzyskat-dolg-bez-raspiski/">Читать →</a>
 			</article>
-								<article class="materials-item">
+								<article class="materials-item" data-material-item data-material-category="Семья и дети" data-material-text="семья и дети как делить ипотеку при разводе: квартира, долг и отношения с банком при разводе нужно разделить не только квартиру, но и понять, кто продолжит платить кредит. решение суда о долях не всегда меняет обязательства перед банком.">
 				<a class="materials-item__image " href="/materialy/kak-delit-ipoteku-pri-razvode/" aria-label="Как делить ипотеку при разводе: квартира, долг и отношения с банком">
 					<img src="/wp-content/themes/prezum/assets/images/materials/organic/07-ipoteka-pri-razvode.jpg" loading="lazy" decoding="async" width="360" height="240" alt="Пара обсуждает документы по недвижимости — иллюстрация к статье о разделе ипотеки при разводе">				</a>
 				<p>Семья и дети</p>
@@ -155,7 +157,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div>При разводе нужно разделить не только квартиру, но и понять, кто продолжит платить кредит. Решение суда о долях не всегда меняет обязательства перед банком.</div>
 				<a class="materials-item__link" href="/materialy/kak-delit-ipoteku-pri-razvode/">Читать →</a>
 			</article>
-								<article class="materials-item">
+								<article class="materials-item" data-material-item data-material-category="Семья и дети" data-material-text="семья и дети лишение родительских прав: основания, порядок и доказательства лишение родительских прав — крайняя мера. суд оценивает не общий конфликт родителей, а конкретные предусмотренные законом основания и доказательства.">
 				<a class="materials-item__image " href="/materialy/lishenie-roditelskih-prav/" aria-label="Лишение родительских прав: основания, порядок и доказательства">
 					<img src="/wp-content/themes/prezum/assets/images/materials/organic/08-lishenie-roditelskih-prav.png" loading="lazy" decoding="async" width="360" height="240" alt="Документы по семейному спору — иллюстрация к статье о лишении родительских прав">				</a>
 				<p>Семья и дети</p>
@@ -163,7 +165,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div>Лишение родительских прав — крайняя мера. Суд оценивает не общий конфликт родителей, а конкретные предусмотренные законом основания и доказательства.</div>
 				<a class="materials-item__link" href="/materialy/lishenie-roditelskih-prav/">Читать →</a>
 			</article>
-								<article class="materials-item">
+								<article class="materials-item" data-material-item data-material-category="Уголовные дела" data-material-text="уголовные дела что делать, если вызывают на допрос: права, адвокат и статья 51 конституции вызов «просто поговорить» может иметь процессуальные последствия. до допроса важно понять свой статус, предмет вопросов и право на юридическую помощь.">
 				<a class="materials-item__image " href="/materialy/chto-delat-esli-vyzyvayut-na-dopros/" aria-label="Что делать, если вызывают на допрос: права, адвокат и статья 51 Конституции">
 					<img src="/wp-content/themes/prezum/assets/images/materials/organic/09-vyzov-na-dopros.jpg" loading="lazy" decoding="async" width="360" height="240" alt="Комната для допроса — иллюстрация к статье о вызове на допрос и помощи адвоката">				</a>
 				<p>Уголовные дела</p>
@@ -171,7 +173,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div>Вызов «просто поговорить» может иметь процессуальные последствия. До допроса важно понять свой статус, предмет вопросов и право на юридическую помощь.</div>
 				<a class="materials-item__link" href="/materialy/chto-delat-esli-vyzyvayut-na-dopros/">Читать →</a>
 			</article>
-								<article class="materials-item">
+								<article class="materials-item" data-material-item data-material-category="Уголовные дела" data-material-text="уголовные дела как обжаловать приговор по уголовному делу: апелляция и кассация апелляция и кассация решают разные задачи. для обжалования важно не просто не согласиться с приговором, а показать конкретные нарушения и соблюсти процессуальный порядок.">
 				<a class="materials-item__image " href="/materialy/obzhalovanie-prigovora-apellyatsiya-kassatsiya/" aria-label="Как обжаловать приговор по уголовному делу: апелляция и кассация">
 					<img src="/wp-content/themes/prezum/assets/images/materials/organic/10-obzhalovanie-prigovora.jpg" loading="lazy" decoding="async" width="360" height="240" alt="Судья изучает документы — иллюстрация к статье об апелляционном и кассационном обжаловании приговора">				</a>
 				<p>Уголовные дела</p>
@@ -179,7 +181,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div>Апелляция и кассация решают разные задачи. Для обжалования важно не просто не согласиться с приговором, а показать конкретные нарушения и соблюсти процессуальный порядок.</div>
 				<a class="materials-item__link" href="/materialy/obzhalovanie-prigovora-apellyatsiya-kassatsiya/">Читать →</a>
 			</article>
-								<article class="materials-item">
+								<article class="materials-item" data-material-item data-material-category="Бизнес и арбитраж" data-material-text="бизнес и арбитраж как обжаловать решение налоговой инспекции налоговый спор обычно начинается не с суда. для большинства решений инспекции сначала необходимо пройти досудебное обжалование в вышестоящем налоговом органе.">
 				<a class="materials-item__image " href="/materialy/kak-obzhalovat-reshenie-nalogovoy-inspektsii/" aria-label="Как обжаловать решение налоговой инспекции">
 					<img src="/wp-content/themes/prezum/assets/images/materials/organic/11-obzhalovanie-nalogovoy.jpg" loading="lazy" decoding="async" width="360" height="240" alt="Финансовые документы и калькулятор — иллюстрация к статье об обжаловании решения налоговой инспекции">				</a>
 				<p>Бизнес и арбитраж</p>
@@ -187,7 +189,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div>Налоговый спор обычно начинается не с суда. Для большинства решений инспекции сначала необходимо пройти досудебное обжалование в вышестоящем налоговом органе.</div>
 				<a class="materials-item__link" href="/materialy/kak-obzhalovat-reshenie-nalogovoy-inspektsii/">Читать →</a>
 			</article>
-								<article class="materials-item">
+								<article class="materials-item" data-material-item data-material-category="Гражданские споры" data-material-text="гражданские споры повреждено жильё или имущество после атаки бпла: что делать и как добиваться компенсации какие документы собрать после повреждения жилья или другого имущества, как подтвердить ущерб и что учитывать при обращении за компенсацией.">
 				<a class="materials-item__image " href="/materialy/ushcherb-posle-ataki-bpla/" aria-label="Повреждено жильё или имущество после атаки БПЛА: что делать и как добиваться компенсации">
 					<img src="/wp-content/themes/prezum/assets/images/materials/organic/12-ushcherb-posle-ataki-bpla.png" loading="lazy" decoding="async" width="360" height="240" alt="Повреждённое имущество и документы для оформления компенсации после атаки БПЛА">				</a>
 				<p>Гражданские споры</p>
@@ -195,7 +197,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div>Какие документы собрать после повреждения жилья или другого имущества, как подтвердить ущерб и что учитывать при обращении за компенсацией.</div>
 				<a class="materials-item__link" href="/materialy/ushcherb-posle-ataki-bpla/">Читать →</a>
 			</article>
-								<article class="materials-item">
+								<article class="materials-item" data-material-item data-material-category="Страховые споры" data-material-text="страховые споры страховая отказала в выплате после атаки бпла: можно ли оспорить отказ почему страховая может отказать после атаки бпла, когда отказ можно оспорить и какие документы особенно важны для спора.">
 				<a class="materials-item__image " href="/materialy/strahovaya-vyplata-posle-ataki-bpla/" aria-label="Страховая отказала в выплате после атаки БПЛА: можно ли оспорить отказ">
 					<img src="/wp-content/themes/prezum/assets/images/materials/organic/13-strahovaya-vyplata-posle-ataki-bpla.png" loading="lazy" decoding="async" width="360" height="240" alt="Проверка страховых документов после повреждения имущества">				</a>
 				<p>Страховые споры</p>
@@ -203,7 +205,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div>Почему страховая может отказать после атаки БПЛА, когда отказ можно оспорить и какие документы особенно важны для спора.</div>
 				<a class="materials-item__link" href="/materialy/strahovaya-vyplata-posle-ataki-bpla/">Читать →</a>
 			</article>
-								<article class="materials-item">
+								<article class="materials-item" data-material-item data-material-category="Бизнес и арбитраж" data-material-text="бизнес и арбитраж атака бпла как форс-мажор: когда можно избежать штрафов и неустойки когда атака бпла действительно может освободить бизнес от ответственности и почему одного факта беспилотной опасности недостаточно.">
 				<a class="materials-item__image " href="/materialy/ataka-bpla-fors-mazhor/" aria-label="Атака БПЛА как форс-мажор: когда можно избежать штрафов и неустойки">
 					<img src="/wp-content/themes/prezum/assets/images/materials/organic/14-ataka-bpla-fors-mazhor.png" loading="lazy" decoding="async" width="360" height="240" alt="Юридическая оценка форс-мажора и договорных рисков для бизнеса">				</a>
 				<p>Бизнес и арбитраж</p>
@@ -212,6 +214,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<a class="materials-item__link" href="/materialy/ataka-bpla-fors-mazhor/">Читать →</a>
 			</article>
 			</div>
+
+	<nav class="materials-pagination" aria-label="Навигация по материалам" data-material-pagination hidden></nav>
 
 	<section class="materials-page__contact">
 		<h2>Не нашли ответ на свой вопрос?</h2>
