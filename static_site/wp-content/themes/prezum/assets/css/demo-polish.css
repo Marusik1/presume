@@ -593,50 +593,6 @@
 	width: min(1280px, calc(100% - 64px));
 }
 
-.prezum-home .prezum-header {
-	height: 132px;
-	background: #fff;
-}
-
-.prezum-home .prezum-top {
-	height: 85px;
-	gap: 36px;
-}
-
-.prezum-home .prezum-logo img {
-	width: 280px;
-	height: auto;
-}
-
-.prezum-home .prezum-phone {
-	font-size: 20px;
-	font-weight: 600;
-}
-
-.prezum-home .prezum-button {
-	min-height: 40px;
-	background: var(--prezum-top-red);
-	border-color: var(--prezum-top-red);
-	border-radius: 4px;
-}
-
-.prezum-home .prezum-button:hover {
-	background: #8f1714;
-}
-
-.prezum-home .prezum-nav {
-	height: 46px;
-	border-color: #e7d8d6;
-}
-
-.prezum-home .prezum-nav a {
-	font-size: 13px;
-}
-
-.prezum-home .prezum-lang {
-	top: 16px;
-}
-
 .prezum-hero-copy {
 	max-width: 760px;
 }
@@ -1597,7 +1553,7 @@
 	}
 
 	.prezum-home .prezum-top {
-		height: 77px;
+		height: 73px;
 	}
 
 	.prezum-home .prezum-logo img {
