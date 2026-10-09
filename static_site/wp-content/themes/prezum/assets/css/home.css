@@ -72,3 +72,46 @@ body.prezum-home{margin:0;background:var(--prezum-background);color:var(--prezum
 .prezum-consent a:hover,.cookie-banner a:hover{color:#8f171d!important}
 .prezum-cookie-settings{display:block;margin:4px 0 0;padding:0;border:0;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .prezum-cookie-settings:hover{color:#fff}
+
+/* Home refresh: make the first screen feel intentional without touching SEO markup. */
+@media(min-width:801px){
+	.prezum-home .prezum-header{height:124px;position:relative;z-index:20;box-shadow:0 1px 0 #eadcda}
+	.prezum-home .prezum-top{height:78px}
+	.prezum-home .prezum-logo img{width:286px}
+	.prezum-home .prezum-nav{height:42px}
+	.prezum-hero{min-height:calc(100svh - 124px);height:auto;background-position:center center}
+	.prezum-hero:before{background:linear-gradient(90deg,rgba(12,7,5,.9) 0%,rgba(20,12,8,.72) 42%,rgba(22,18,15,.28) 72%,rgba(22,18,15,.08) 100%)}
+	.prezum-hero .prezum-shell{display:flex;align-items:center}
+	.prezum-hero-copy{max-width:760px;padding:72px 0 86px}
+	.prezum-hero h1{max-width:760px;margin-bottom:24px;font-size:clamp(58px,5.4vw,86px);line-height:.96;letter-spacing:-.025em}
+	.prezum-hero-copy>p{max-width:610px;margin-bottom:32px;font-size:20px;line-height:1.45}
+	.prezum-hero-buttons{gap:14px}
+	.prezum-hero-buttons .prezum-button{min-height:48px;padding:0 34px}
+	.prezum-hero-buttons .prezum-button-outline{min-width:230px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.82)}
+	.prezum-hero-buttons .prezum-button-outline:hover{background:#fff;color:#981c19!important}
+}
+
+@media(max-width:800px){
+	.prezum-home .prezum-header{height:77px;position:relative;z-index:40;background:#fff}
+	.prezum-home .prezum-nav{position:absolute;top:77px;right:0;left:0;z-index:45;background:#fff}
+	.prezum-home .prezum-nav.open{display:block}
+	.prezum-home .prezum-nav .prezum-shell{width:100%;padding:0 14px;background:#fff}
+	.prezum-home .prezum-nav a{height:44px;border-bottom:1px solid #eee4e2;background:#fff;color:#202020}
+	.prezum-hero{min-height:calc(100svh - 77px);height:auto;background-position:center center}
+	.prezum-hero:before{background:linear-gradient(180deg,rgba(12,7,5,.72),rgba(12,7,5,.62) 45%,rgba(12,7,5,.9))}
+	.prezum-hero .prezum-shell{display:flex;align-items:flex-end;min-height:calc(100svh - 77px)}
+	.prezum-hero-copy{width:100%;padding:0 0 54px}
+	.prezum-hero h1{max-width:420px;margin-bottom:16px;font-size:clamp(38px,11vw,54px);line-height:.98}
+	.prezum-hero-copy>p{max-width:340px;margin-bottom:22px;font-size:16px;line-height:1.45}
+	.prezum-hero-buttons{width:min(300px,100%);gap:10px}
+	.prezum-hero-buttons .prezum-button{width:100%;min-height:46px}
+}
+
+@media(max-width:520px){
+	.prezum-home .prezum-logo img{width:190px}
+	.prezum-hero{background-position:58% center}
+	.prezum-hero .prezum-shell{min-height:calc(100svh - 77px)}
+	.prezum-hero-copy{padding-bottom:44px}
+	.prezum-hero h1{font-size:42px}
+	.prezum-hero-copy>p{font-size:15px}
+}
