@@ -116,33 +116,39 @@ body.prezum-home{margin:0;background:var(--prezum-background);color:var(--prezum
 	.prezum-hero-copy>p{font-size:15px}
 }
 
-.prezum-hero__inner{position:relative}
-.prezum-hero-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;padding:0;list-style:none;border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid rgba(255,255,255,.16);background:rgba(18,14,12,.34);backdrop-filter:blur(7px)}
-.prezum-hero-facts li{min-height:82px;padding:17px 22px;border-right:1px solid rgba(255,255,255,.14)}
-.prezum-hero-facts li:last-child{border-right:0}
-.prezum-hero-facts b{display:block;margin-bottom:7px;color:#fff;font:400 23px/1.05 "Cormorant Garamond",Georgia,serif}
-.prezum-hero-facts span{display:block;color:rgba(255,255,255,.76);font-size:11px;line-height:1.35;text-transform:uppercase;letter-spacing:.08em}
+.prezum-trust-strip{background:#f7f4f1;border-bottom:1px solid #e2d8d4}
+.prezum-trust-strip ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;padding:0;list-style:none;border-left:1px solid #e2d8d4}
+.prezum-trust-strip li{min-height:88px;padding:18px 22px;border-right:1px solid #e2d8d4}
+.prezum-trust-strip b{display:block;margin-bottom:7px;color:#202020;font:400 25px/1.05 "Cormorant Garamond",Georgia,serif}
+.prezum-trust-strip span{display:block;color:#77736f;font-size:11px;line-height:1.35;text-transform:uppercase;letter-spacing:.08em}
+.prezum-price-entry{padding:34px 0;background:#eeeae6;border-top:1px solid #d9d4cf;border-bottom:1px solid #d9d4cf}
+.prezum-price-entry .prezum-shell{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr) auto;gap:34px;align-items:center}
+.prezum-price-entry p{margin:0;color:#4f4b47;font-size:14px;line-height:1.6}
+.prezum-price-entry div>p{margin:0 0 8px;color:#c51f28;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.prezum-price-entry h2{margin:0;color:#202020;font:400 32px/1.06 "Cormorant Garamond",Georgia,serif}
+.prezum-price-entry span{display:block;width:38px;height:2px;margin-top:16px;background:#c51f28}
+.prezum-price-entry .prezum-button{min-width:210px}
 
 @media(min-width:801px){
-	.prezum-hero__inner{flex-direction:column;align-items:stretch;justify-content:center;min-height:calc(100svh - 124px)}
 	.prezum-hero-copy{width:100%}
-	.prezum-hero-facts{margin-top:auto;margin-bottom:34px}
 }
 
 @media(max-width:800px){
-	.prezum-hero__inner{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;gap:18px}
-	.prezum-hero-facts{grid-template-columns:repeat(2,minmax(0,1fr));margin:0 0 22px;background:rgba(18,14,12,.48)}
-	.prezum-hero-facts li{min-height:66px;padding:12px 14px}
-	.prezum-hero-facts li:nth-child(2n){border-right:0}
-	.prezum-hero-facts b{font-size:20px}
-	.prezum-hero-facts span{font-size:9px}
+	.prezum-trust-strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+	.prezum-trust-strip li{min-height:74px;padding:14px 16px}
+	.prezum-trust-strip li:nth-child(2n){border-right:0}
+	.prezum-price-entry{padding:28px 0}
+	.prezum-price-entry .prezum-shell{grid-template-columns:1fr;gap:18px}
+	.prezum-price-entry h2{font-size:30px}
+	.prezum-price-entry .prezum-button{width:min(280px,100%)}
 }
 
 @media(max-width:520px){
-	.prezum-hero-facts{grid-template-columns:1fr;margin-bottom:16px}
-	.prezum-hero-facts li{min-height:0;border-right:0;border-bottom:1px solid rgba(255,255,255,.14);padding:10px 12px}
-	.prezum-hero-facts li:last-child{border-bottom:0}
-	.prezum-hero-facts b{font-size:18px}
+	.prezum-trust-strip ul{grid-template-columns:1fr;border-left:0}
+	.prezum-trust-strip li{min-height:0;border-right:0;border-bottom:1px solid #e2d8d4;padding:13px 0}
+	.prezum-trust-strip li:last-child{border-bottom:0}
+	.prezum-trust-strip b{font-size:21px}
+	.prezum-price-entry .prezum-shell{width:calc(100% - 36px)}
 }
 
 /* Integrated desktop header over the home hero. */
