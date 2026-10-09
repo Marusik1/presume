@@ -115,3 +115,24 @@ body.prezum-home{margin:0;background:var(--prezum-background);color:var(--prezum
 	.prezum-hero h1{font-size:42px}
 	.prezum-hero-copy>p{font-size:15px}
 }
+
+/* Integrated desktop header over the home hero. */
+@media(min-width:801px){
+	.prezum-home .prezum-header{position:absolute;top:0;right:0;left:0;height:124px;background:linear-gradient(180deg,rgba(16,12,10,.72),rgba(16,12,10,.18));border-top:0;box-shadow:none;color:#fff}
+	.prezum-home .prezum-top{height:78px}
+	.prezum-home .prezum-logo{display:inline-flex;align-items:center;min-height:60px;padding:6px 12px 6px 0;background:rgba(255,255,255,.92);box-shadow:0 12px 28px rgba(0,0,0,.14)}
+	.prezum-home .prezum-logo img{width:286px}
+	.prezum-home .prezum-phone{color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.32)}
+	.prezum-home .prezum-head-actions .prezum-button{box-shadow:0 10px 24px rgba(0,0,0,.18)}
+	.prezum-home .prezum-lang,.prezum-home .prezum-lang a{color:rgba(255,255,255,.78)}
+	.prezum-home .prezum-lang a.active{color:#fff;border-bottom-color:#fff}
+	.prezum-home .prezum-lang i{color:rgba(255,255,255,.35)}
+	.prezum-home .prezum-nav{height:46px;border-top:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.16);background:rgba(16,12,10,.18);backdrop-filter:blur(4px)}
+	.prezum-home .prezum-nav a{color:rgba(255,255,255,.82)}
+	.prezum-home .prezum-nav a:hover,.prezum-home .prezum-nav a.active{color:#fff}
+	.prezum-home .prezum-nav a.active:after{background:#fff}
+	.prezum-home .prezum-nav a:hover:after{background:rgba(255,255,255,.62)}
+	.prezum-hero{min-height:100svh;padding-top:124px;background-position:center center}
+	.prezum-hero .prezum-shell{min-height:calc(100svh - 124px)}
+	.prezum-hero-copy{padding:38px 0 78px}
+}
