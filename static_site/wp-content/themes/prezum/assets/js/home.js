@@ -13,5 +13,39 @@
  if(contactPanel){contactPanel.addEventListener('click',function(event){if(event.target===contactPanel)closeContact()});contactPanel.addEventListener('close',function(){document.documentElement.classList.remove('prezum-modal-open')})}
  var formToggle=document.querySelector('[data-contact-form-toggle]'),contactForm=document.querySelector('[data-contact-form]');
  if(formToggle&&contactForm)formToggle.addEventListener('click',function(){var isHidden=contactForm.hidden;contactForm.hidden=!isHidden;formToggle.setAttribute('aria-expanded',String(isHidden));if(isHidden){var input=contactForm.querySelector('input:not([type=hidden])');if(input)input.focus()}});
+ var homeHelp=document.querySelector('[data-home-help]');
+ if(homeHelp){
+  var helpTabs=Array.prototype.slice.call(homeHelp.querySelectorAll('[data-help-group]'));
+  var helpPanels=Array.prototype.slice.call(homeHelp.querySelectorAll('[data-help-panel]'));
+  var mobileHelp=window.matchMedia('(max-width: 900px)');
+  homeHelp.querySelectorAll('[data-help-card]').forEach(function(row){
+   if(!row.getAttribute('data-help-summary')){
+    var visual=homeHelp.querySelector('[data-help-visual="'+row.getAttribute('data-help-card')+'"] span');
+    if(visual)row.setAttribute('data-help-summary',visual.textContent.trim());
+   }
+  });
+  var setHelpVisual=function(key){
+   homeHelp.querySelectorAll('[data-help-card]').forEach(function(row){row.classList.toggle('is-active',row.getAttribute('data-help-card')===key);});
+   homeHelp.querySelectorAll('[data-help-visual]').forEach(function(card){card.classList.toggle('is-active',card.getAttribute('data-help-visual')===key);});
+  };
+  var activateFirst=function(key){var first=homeHelp.querySelector('[data-help-panel="'+key+'"] [data-help-card]');if(first)setHelpVisual(first.getAttribute('data-help-card'));};
+  helpTabs.forEach(function(tab){
+   tab.addEventListener('click',function(){
+    var key=tab.getAttribute('data-help-group');
+    helpTabs.forEach(function(item){var active=item===tab;item.classList.toggle('is-active',active);item.setAttribute('aria-pressed',String(active));});
+    helpPanels.forEach(function(panel){panel.classList.toggle('is-active',panel.getAttribute('data-help-panel')===key);});
+    activateFirst(key);
+   });
+  });
+  homeHelp.querySelectorAll('[data-help-card]').forEach(function(row){
+   var activate=function(){setHelpVisual(row.getAttribute('data-help-card'));};
+   row.addEventListener('mouseenter',activate);
+   row.addEventListener('focus',activate);
+   row.addEventListener('click',function(event){if(mobileHelp.matches&&!row.classList.contains('is-active')){event.preventDefault();activate();}});
+  });
+  homeHelp.addEventListener('keydown',function(event){
+   if(event.key==='Escape'){var panel=homeHelp.querySelector('[data-help-panel].is-active');if(panel){var first=panel.querySelector('[data-help-card]');if(first){setHelpVisual(first.getAttribute('data-help-card'));first.focus();}}}
+  });
+ }
  var cookieBanner=document.querySelector('[data-cookie-banner]');if(cookieBanner&&!localStorage.getItem('prezum_cookie_choice')){cookieBanner.hidden=false;}document.querySelectorAll('[data-cookie-choice]').forEach(function(button){button.addEventListener('click',function(){localStorage.setItem('prezum_cookie_choice',button.getAttribute('data-cookie-choice'));if(cookieBanner){cookieBanner.hidden=true;}});});document.querySelectorAll('[data-cookie-settings]').forEach(function(button){button.addEventListener('click',function(){if(cookieBanner){cookieBanner.hidden=false;cookieBanner.querySelector('[data-cookie-choice]')?.focus();}});});
 })();
