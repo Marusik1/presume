@@ -255,7 +255,7 @@ body.prezum-home{margin:0;background:var(--prezum-background);color:var(--prezum
 
 /* Two-level home help section. */
 .help-directions--audience{padding:64px 0 70px;background:#f4f2f2;color:#202020;border-top:1px solid #d9d4cf;border-bottom:1px solid #d9d4cf}
-.help-directions--audience .prezum-shell{width:calc(100% - 48px);max-width:none}
+.help-directions--audience .prezum-shell{width:min(1760px,calc(100% - 56px))!important;max-width:none!important}
 .help-directions--audience .help-directions__header{display:grid;grid-template-columns:minmax(0,480px) minmax(0,1fr);gap:60px;align-items:end;margin:0 0 32px;text-align:left}
 .help-directions--audience .help-directions__header p{margin:0 0 10px;color:#c51f28;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
 .help-directions--audience .help-directions__header h2{margin:0;color:#202020;font-size:46px;line-height:1.02;text-align:left}
@@ -290,12 +290,12 @@ body.prezum-home{margin:0;background:var(--prezum-background);color:var(--prezum
 .help-audience-visuals{position:sticky;top:92px;min-height:680px;background:#e7e2dd;overflow:hidden}
 .help-visual-card{position:absolute;inset:0;display:flex;align-items:flex-end;background-position:center;background-size:cover;color:#fff;opacity:0;pointer-events:none;transition:opacity .34s ease,transform .46s ease;transform:scale(1.04)}
 .help-visual-card.is-active{opacity:1;pointer-events:auto;transform:scale(1)}
-.help-visual-card:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,13,18,.05),rgba(10,13,18,.48) 45%,rgba(10,13,18,.94))}
+.help-visual-card:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,13,18,.18),rgba(10,13,18,.34) 30%,rgba(10,13,18,.72) 62%,rgba(10,13,18,.96))}
 .help-visual-card div{position:relative;z-index:1;max-width:640px;padding:44px}
-.help-visual-card p{margin:0 0 12px;color:#ffddd9;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-.help-visual-card h3{margin:0;color:#fff;font:400 50px/1.02 "Cormorant Garamond",Georgia,serif}
-.help-visual-card span{display:block;margin-top:16px;color:rgba(255,255,255,.82);font-size:16px;line-height:1.55}
-.help-visual-card b{display:inline-block;margin-top:22px}
+.help-visual-card p{margin:0 0 12px;color:#ffddd9;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 2px 8px rgba(0,0,0,.75)}
+.help-visual-card h3{margin:0;color:#fff;font:400 50px/1.02 "Cormorant Garamond",Georgia,serif;text-shadow:0 3px 14px rgba(0,0,0,.78),0 1px 2px rgba(0,0,0,.9)}
+.help-visual-card span{display:block;margin-top:16px;color:rgba(255,255,255,.9);font-size:16px;line-height:1.55;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+.help-visual-card b{display:inline-block;margin-top:22px;text-shadow:0 2px 8px rgba(0,0,0,.8)}
 .home-specials{padding:58px 0;background:#f4f2f2;border-bottom:1px solid #d9d4cf}
 .home-specials .prezum-shell{width:min(1280px,calc(100% - 64px))}
 .home-specials header{max-width:720px;margin-bottom:28px}
