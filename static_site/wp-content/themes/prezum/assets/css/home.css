@@ -273,11 +273,14 @@ body.prezum-home{margin:0;background:var(--prezum-background);color:var(--prezum
 .help-audience-layout--single{margin-top:4px}
 .help-audience-panel{display:none;grid-template-columns:minmax(0,.9fr) minmax(560px,1.1fr);gap:46px;align-items:stretch}
 .help-audience-panel.is-active{display:grid}
-.help-audience-list{max-height:620px;overflow:auto;border-top:1px solid rgba(255,255,255,.18);scrollbar-color:#c51f28 rgba(255,255,255,.08)}
+.help-audience-list{max-height:620px;overflow:auto;scrollbar-color:#c51f28 rgba(255,255,255,.08)}
+.help-audience-group{border-top:1px solid rgba(255,255,255,.18)}
+.help-audience-group+.help-audience-group{margin-top:28px}
+.help-audience-group>p{display:flex;align-items:center;gap:14px;margin:0;padding:0 0 14px;color:#ffddd9;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.help-audience-group>p:after{content:"";height:1px;flex:1;background:rgba(255,255,255,.14)}
 .help-audience-row{display:grid;grid-template-columns:42px minmax(0,1fr) 24px;gap:6px 18px;align-items:center;min-height:68px;border-bottom:1px solid rgba(255,255,255,.18);color:#f4f2f2;transition:padding .18s ease,border-color .18s ease,color .18s ease,background .18s ease}
 .help-audience-row span{font-weight:700}
 .help-audience-row b{font-size:18px;line-height:1.25}
-.help-audience-row em{display:block;width:max-content;margin-top:6px;padding:3px 7px;border:1px solid rgba(197,31,40,.6);color:#ffddd9;font:700 10px/1 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
 .help-audience-row i{font-size:30px;font-style:normal;font-weight:200;transition:transform .18s ease,color .18s ease}
 .help-audience-row:after{content:attr(data-help-summary);grid-column:2/4;display:block;max-height:0;color:rgba(255,255,255,.68);font-size:14px;line-height:1.45;opacity:0;overflow:hidden;transform:translateY(-4px);transition:max-height .24s ease,opacity .22s ease,transform .22s ease}
 .help-audience-row:hover,.help-audience-row:focus-visible,.help-audience-row.is-active{padding-left:8px;border-bottom-color:#c51f28;background:rgba(255,255,255,.04);color:#fff}
@@ -311,6 +314,7 @@ body.prezum-home{margin:0;background:var(--prezum-background);color:var(--prezum
 	.help-directions--audience .help-directions__header span{width:48px;height:2px;margin:18px 0;background:#c51f28}
 	.help-audience-panel.is-active{display:block}
 	.help-audience-list{max-height:none;overflow:visible}
+	.help-audience-group+.help-audience-group{margin-top:22px}
 	.help-audience-visuals{position:relative;top:auto;min-height:360px;margin-top:24px}
 	.home-specials__grid{grid-template-columns:1fr}
 }
