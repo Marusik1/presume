@@ -21,13 +21,14 @@ const data=[
 ['ЕСПЧ','Международная практика','Когда важна срочность','В деле Али Феруза защита указывала на риски для журналиста при возвращении в Узбекистан. Как уведомление Европейского суда повлияло на ход заседания в Москве, можно проследить по хронике из зала суда.','home/echr-hearing-proof-960.webp','Хроника заседания в «Медиазоне» ↗','https://zona.media/online/2017/08/08/ali-mosgor-2'],
 ['Дело Эшанкулова','Уголовная защита · 2011–2014','Оправдание устояло в апелляции','Маратбека Эшанкулова обвинили в незаконном пересечении границы из-за несходства с фотографией в паспорте. Суд оправдал его. Московский областной суд оставил приговор в силе.','practice/01-eshankulov-shishov-after-acquittal.jpg','Обстоятельства дела',root+'dela/maratbek-eshankulov/'],
 ['О коллегии','Москва · с 2003 года','Более 20 лет практики','Коллегия «Презумпция» работает в Москве с 2003 года. Коллегию возглавляет Филипп Шишов. Ниже можно посмотреть его наградные документы и перейти в реестр адвокатов.','home/sivtsev-vrazhek-43-proof-960.webp','Статус и документы','show.html#c']];
+data.unshift(data.pop());
 function gallery(sel,start){
 const A=sel==='#a',wrap=q(sel),menu=wrap.querySelector(A?'.tabs':'.list'),pic=wrap.querySelector('img'),area=wrap.querySelector('[aria-live]');let n=start;
 function show(j){n=(j+4)%4;const [name,tag,h,p,img,link,url]=data[n];pic.src=base+img;pic.alt=name;area.innerHTML='<small>'+tag+'</small><h3>'+h+'</h3><p>'+p+'</p><a target="_blank" rel="noopener" class="'+(A?'':'link')+'" href="'+url+'">'+link+ ' →</a>';menu.querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-pressed',k===n));if(A)q('.controls span').textContent='0'+(n+1)+' / 04'}
 data.forEach(([name],j)=>{let b=document.createElement('button');b.innerHTML='<i>0'+(j+1)+'</i>'+name;b.onclick=()=>show(j);menu.append(b)});show(n);
 if(A){q('.controls button').onclick=()=>show(n-1);q('.controls button:last-child').onclick=()=>show(n+1);let x,y;const st=q('.stage');st.ontouchstart=e=>{x=e.touches[0].clientX;y=e.touches[0].clientY};st.ontouchend=e=>{let dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>Math.max(45,Math.abs(e.changedTouches[0].clientY-y)))show(n-Math.sign(dx))}}
 }
-gallery('#a',0);gallery('#b',2);
+gallery('#a',0);gallery('#b',3);
 q('.portrait').src=base+'about/shishov_solo_portrait_official.png';
 for(const [file,title,sub] of [['shishov_medal_official-screen.webp','Нагрудный знак «Почётный адвокат»','Адвокатская палата Московской области'],['shishov_honorary_certificate_2019-screen.webp','Почётная грамота','Федеральная палата адвокатов РФ · 1 августа 2019']]){
 let b=document.createElement('button');b.className='doc';b.innerHTML='<img alt="" src="'+base+'about/'+file+'"><span>'+title+'<em>'+sub+'</em></span> ⤢';b.onclick=()=>{q('dialog img').src=b.firstChild.src;q('dialog img').alt=title;q('dialog').showModal()};q('#docs').append(b)}
