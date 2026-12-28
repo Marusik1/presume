@@ -1,0 +1,25 @@
+Image sources for the homepage "С чем мы помогаем" section.
+
+criminal-defense.jpg
+Source: Wikimedia Commons, "Тверской суд 1.jpg"
+https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B2%D0%B5%D1%80%D1%81%D0%BA%D0%BE%D0%B9_%D1%81%D1%83%D0%B4_1.jpg
+
+family-law.jpg
+Source: Wikimedia Commons, "Мещанский районный суд.jpg"
+https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D1%89%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%B4.jpg
+
+inheritance-documents.jpg
+Source: Wikimedia Commons, "Таганский районный суд города Москвы.jpg"
+https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B0%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%B4_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B.jpg
+
+real-estate-dispute.jpg
+Source: Wikimedia Commons, "20160725 122853 Moscow.jpg"
+https://commons.wikimedia.org/wiki/File:20160725_122853_Moscow.jpg
+
+copyright-law.jpg
+Source: Wikimedia Commons, "Офис Мирового судьи - panoramio.jpg"
+https://commons.wikimedia.org/wiki/File:%D0%9E%D1%84%D0%B8%D1%81_%D0%9C%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D1%81%D1%83%D0%B4%D1%8C%D0%B8_-_panoramio.jpg
+
+tax-dispute.jpg
+Source: Wikimedia Commons, "Здание Арбитражного суда - panoramio.jpg"
+https://commons.wikimedia.org/wiki/File:%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%90%D1%80%D0%B1%D0%B8%D1%82%D1%80%D0%B0%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D1%83%D0%B4%D0%B0_-_panoramio.jpg

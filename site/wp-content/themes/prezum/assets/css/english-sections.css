@@ -1,0 +1,25 @@
+.english-content { padding-block: 48px 80px; }
+.english-content .english-intro { max-width: 960px; padding-bottom: 48px; border-bottom: 1px solid #d8d3cf; }
+.english-content .english-intro > p { color: #b21e22; font-size: 12px; text-transform: uppercase; }
+.english-content .english-intro h1 { font-size: 56px; margin: 16px 0 24px; }
+.english-content .english-intro > div { font-size: 20px; line-height: 1.5; max-width: 64ch; }
+.english-content section { margin-top: 64px; }
+.english-content h2 { font-size: 40px; }
+.english-content h3 { font-size: 28px; }
+.english-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 40px; }
+.english-row { display: block; border-top: 1px solid #d8d3cf; padding: 28px 0; }
+.english-row p { max-width: 48ch; }
+.english-content a > span, .english-content figcaption { color: #b21e22; }
+.english-about { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 64px; }
+.english-about figure { margin: 0; }
+.english-about img { width: 100%; max-height: 560px; object-fit: contain; }
+.english-case img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+.english-case h3 { margin: 20px 0 12px; }
+.english-content a:focus-visible { outline: 2px solid #b21e22; outline-offset: 5px; }
+@media(max-width:820px) {
+ .english-content .english-intro h1 { font-size: 38px; }
+ .english-content h2 { font-size: 30px; }
+ .english-content h3 { font-size: 25px; }
+ .english-grid,.english-about { grid-template-columns: 1fr; gap: 32px; }
+ .english-content section { margin-top: 44px; }
+}

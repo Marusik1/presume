@@ -1,0 +1,21 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Проверка страниц · Презумпция</title><style>
+@font-face{font-family:L;src:url(/visual/literata-regular.ttf)}
+body{margin:0 auto;width:min(92%,1200px);font:16px/1.5 Arial;color:#292421;background:#f8f6f3;padding:45px 0}h1{font:clamp(30px,4vw,48px) L,Georgia;margin:14px 0}a,small{color:#921e22;text-decoration:none}a:hover{text-decoration:underline}nav,header{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}nav{background:#f8f6f3;padding:18px 0;position:sticky;top:0}select,input,button{padding:11px;border:1px solid #d9cdc2;background:white;font:inherit;max-width:100%;box-sizing:border-box}button{background:#951a20;color:white;cursor:pointer}article{display:grid;grid-template-columns:170px 1.3fr 1fr;gap:18px;padding:20px 0;border-top:1px solid #dbd3cb}article a{font:20px/1.4 L,Georgia}div,span{overflow-wrap:anywhere}span{font-size:14px;color:#625b58}summary{cursor:pointer}p{max-width:800px}em{color:#196149;white-space:pre-wrap} @media(max-width:760px){article{display:block}article a,article span{display:block;margin:10px 0}nav{position:static}input,select{width:100%}}
+</style><header><small>ПРЕЗУМПЦИЯ · ЛОКАЛЬНЫЙ ПРОСМОТР</small><a href="/">Открыть главную →</a><button>Скачать замечания</button></header>
+<h1>Проверка страниц</h1><p>83 существующие страницы · 29 переименований · 281 новая. Порядок новых страниц соответствует номерам в PDF. Тексты и фото для согласования. Заявки отключены.</p>
+<nav><input type="search" placeholder="Название, запрос или адрес"><select id="group"><option value="">Все разделы</option></select><select id="state"><option value="">Все страницы</option><option value="expanded">42 обновлённые услуги</option><option value="services">Только услуги</option><option>Новая</option><option>Переименовать</option><option>Есть</option><option>С замечаниями</option></select><b></b></nav><main></main>
+<script src="/review.js"></script><script>
+const q=s=>document.querySelector(s),field=q('input'),g=q('#group'),statusBox=q('#state'),get=r=>localStorage.getItem('core-note:'+r.url)||''
+for(let name of new Set(catalog.map(r=>r.g)))g.add(new Option(name,name))
+if(location.hash==='#services')statusBox.value='services'
+if(location.hash==='#expanded')statusBox.value='expanded'
+catalog.sort((a,b)=>(a.n||999)-(b.n||999))
+function draw(){const out=q('main');out.replaceChildren();let n=0
+for(let r of catalog){if(g.value&&g.value!==r.g||statusBox.value&&(statusBox.value==='expanded'?!r.expanded:statusBox.value==='services'?!r.service:statusBox.value==='С замечаниями'?!get(r):r.st!==statusBox.value)||![r.h,r.marker,r.url,r.n].join(' ').toLowerCase().includes(field.value.trim().toLowerCase()))continue
+let a=document.createElement('article');a.innerHTML='<div><small></small><br><span></span></div><div><a target="_blank"></a><br><span></span><em></em></div><span><details><summary>Title и описание</summary><p></p><p></p></details></span>'
+let l=a.querySelector('a');l.href=r.url;l.textContent=r.h;a.querySelector('small').textContent=r.st+(r.n?' № '+r.n:'');a.querySelector('span').textContent=r.g+' · PDF '+r.pdf;a.querySelectorAll('span')[1].textContent=r.url;a.querySelector('em').textContent=get(r)?'\n'+get(r):'';a.querySelector('p').textContent=r.title;a.querySelectorAll('p')[1].textContent=r.desc;out.append(a);n++}
+q('nav b').textContent=n+' из 393'}
+for(let x of [field,g,statusBox])x.oninput=draw
+window.onstorage=draw;draw()
+q('button').onclick=()=>{let a=document.createElement('a');a.download='prezum-notes.txt';a.href=URL.createObjectURL(new Blob([catalog.filter(get).map(r=>r.h+' '+r.url+'\n'+get(r)).join('\n\n')],{type:'text/plain;charset=utf-8'}));a.click();URL.revokeObjectURL(a.href)}
+</script></html>

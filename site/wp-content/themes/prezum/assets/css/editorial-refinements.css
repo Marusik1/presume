@@ -1,0 +1,69 @@
+.prezum-internal {
+ --type-reading-heading: 30px;
+ --line-reading: 1.75;
+ --space-reading-section: 40px;
+}
+.prezum-internal.prezum-internal .practice-page__hero { max-width: 920px; margin: 0; text-align: left; }
+.prezum-internal.prezum-internal .practice-page__hero h1 { max-width: 24ch; margin: 0 0 20px; }
+.prezum-internal .practice-page__hero > span { display: none; }
+.prezum-internal .practice-page__hero > div { max-width: 65ch; margin: 0; }
+.prezum-internal .practice-page__crumbs { margin-bottom: 32px; }
+.prezum-internal .practice-page__filters { justify-content: flex-start; gap: 8px 24px; margin: 28px 0 12px; border-bottom: 1px solid #d9d4cf; }
+.prezum-internal .practice-page__filters button { min-height: 44px; padding: 10px 0; border: 0; border-bottom: 2px solid transparent; background: transparent; color: #545454; }
+.prezum-internal .practice-page__filters button:is(:hover,.is-active) { background: transparent; color: #b21e22; border-bottom-color: #b21e22; }
+.prezum-internal.prezum-internal .practice-page__count { color: #646464; font: 400 var(--type-small)/1.5 var(--font-ui); margin: 0 0 36px; }
+.prezum-internal .practice-page__landmarks > header,.prezum-internal .practice-page__other > header { text-align: left; margin-bottom: 24px; }
+.prezum-internal .practice-page__other { margin-top: 56px; }
+.prezum-internal .practice-case__body { padding: 32px; }
+.prezum-internal .practice-case__body > a,.prezum-internal .practice-dossier > a { align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; padding-block: 8px; }
+.prezum-internal .practice-case h3 a,.prezum-internal .practice-dossier h3 a { font: inherit; line-height: inherit; color: inherit; }
+.prezum-internal .practice-case h3 a:hover,.prezum-internal .practice-dossier h3 a:hover { color: #b21e22; }
+.prezum-internal .practice-case__meta,.prezum-internal .practice-dossier > p { flex-wrap: wrap; gap: 8px 16px; }
+.prezum-internal .practice-dossier > p em { color: #646464; font-style: normal; }
+.prezum-internal .practice-dossier { padding: 28px; min-width: 0; }
+.prezum-internal .practice-page__publication-note { margin-top: 36px; padding-top: 24px; border-top: 1px solid #d9d4cf; color: #646464; }
+.prezum-internal .practice-page [hidden] { display: none !important; }
+.prezum-internal .case-page__image { margin: 0 0 var(--space-reading-section); }
+.prezum-internal .case-page__image img { max-height: 340px; }
+.prezum-internal .case-page__back { margin-top: 32px; }
+.prezum-internal .case-page__back a { display: inline-flex; align-items: center; min-height: 44px; color: #b21e22; text-underline-offset: 4px; }
+.prezum-internal .case-source-note { display: block; margin-top: 8px; font: 400 14px/1.5 var(--font-ui); color: #646464; }
+.prezum-internal .material-article__back { margin-top: 28px; }
+.prezum-internal .material-law-reference { display: block; margin-top: 10px; color: #646464; font: 400 14px/1.6 var(--font-ui); }
+.prezum-internal .material-law-reference a { color: #a51d22; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.prezum-internal .material-article__back a { display: inline-flex; align-items: center; min-height: 44px; color: #b21e22; text-underline-offset: 4px; }
+.prezum-internal.prezum-internal .material-article__hero { grid-template-columns: minmax(0,1.2fr) minmax(0,.8fr); gap: 48px; }
+.prezum-internal .material-article__hero > div { min-width: 0; }
+.prezum-internal .material-article__hero img { aspect-ratio: 4/3; height: auto; }
+.prezum-internal .material-article__layout { grid-template-columns: 250px minmax(0,700px); gap: 56px; }
+.prezum-internal .material-article__toc { top: 24px; max-height: calc(100vh - 48px); overflow-y: auto; padding-right: 12px; scrollbar-width: thin; }
+.prezum-internal .material-article__toc summary { cursor: pointer; color: #b21e22; font: 500 var(--type-ui)/1.5 var(--font-ui); margin-bottom: 16px; }
+.prezum-internal .material-article__toc nav { display: grid; gap: 0; }
+.prezum-internal .material-article__toc a { padding: 7px 0; font: 400 14px/1.5 var(--font-ui); color: #545454; }
+.prezum-internal .material-article__toc a:is(:hover,:focus-visible) { color: #b21e22; }
+.prezum-internal.prezum-internal .material-article__content h2 { font: 400 var(--type-reading-heading)/1.3 var(--font-editorial); margin: var(--space-reading-section) 0 18px; text-wrap: pretty; scroll-margin-top: 24px; }
+.prezum-internal.prezum-internal .material-article__content :is(p,li) { line-height: var(--line-reading); }
+.prezum-internal .material-article__summary { background: transparent; padding: 4px 0 16px; margin-bottom: 24px; border-bottom: 1px solid #d9d4cf; }
+.prezum-internal.prezum-internal .material-article__summary h2 { margin-top: 0; }
+.prezum-internal .material-article__content .material-editorial-extra { display: contents; }
+.prezum-internal .material-legal-source { padding-top: 24px; border-top: 1px solid #d9d4cf; margin-top: 40px; }
+.prezum-internal.prezum-internal .material-legal-source h2 { font: 500 var(--type-ui)/1.5 var(--font-ui); margin: 0 0 12px; }
+.prezum-internal .material-legal-source a { overflow-wrap: anywhere; }
+.prezum-internal .material-article__cta { padding: 28px 0; border-block: 1px solid #d9d4cf; background: transparent; }
+.prezum-internal.prezum-internal .material-article__cta h2 { margin-top: 0; }
+.prezum-internal.prezum-internal .material-article__photo-credit { font: 400 13px/1.5 var(--font-ui); color: #646464; }
+@media(max-width:900px) {
+ .prezum-internal.prezum-internal .material-article__hero,.prezum-internal .material-article__layout { grid-template-columns: minmax(0,1fr); gap: 28px; }
+ .prezum-internal .material-article__toc { position: static; display: block; max-height: none; overflow: visible; padding-right: 0; }
+ .prezum-internal .material-article__hero img { max-height: 300px; }
+}
+@media(max-width:767px) {
+ .prezum-internal { --type-reading-heading: 25px; --space-reading-section: 32px; }
+ .prezum-internal .practice-page__filters { gap: 0 18px; }
+ .prezum-internal .practice-page__count { margin-bottom: 24px; }
+ .prezum-internal .practice-case__body { padding: 24px 0; }
+ .prezum-internal .practice-dossier { padding: 24px 0; }
+ .prezum-internal .practice-page__other { margin-top: 40px; }
+ .prezum-internal .case-page__image img { max-height: 260px; }
+}
+@media print { .prezum-internal .material-article__toc { position: static; max-height: none; overflow: visible; } }

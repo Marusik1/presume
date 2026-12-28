@@ -1,0 +1,8 @@
+.prezum-submit-status { max-width: 1100px; margin: 24px auto; padding: 20px 24px; border-left: 3px solid #b21e22; background: #fff; color: #202020; font: 400 18px/1.6 Onest, Arial, sans-serif; }
+.prezum-internal .industries-accordion-page__intro h1,
+.prezum-internal .practice-page__hero h1,
+.prezum-internal .faq-page > header h1 { font: 400 var(--type-section,52px)/1.15 var(--font-editorial,Georgia); margin: 0 0 24px; }
+[data-material-pagination] a { display: inline-flex; min-width: 44px; min-height: 44px; align-items: center; justify-content: center; color: #646464; text-decoration: none; }
+[data-material-pagination] a.is-active { color: #b21e22; border-bottom: 2px solid currentColor; }
+.service-editorial-reading a { color: #a51c18; text-decoration: underline; text-underline-offset: 4px; }
+@media(max-width:767px) { .prezum-submit-status { margin: 20px; padding: 16px; } }

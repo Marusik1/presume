@@ -1,0 +1,112 @@
+@font-face { font-family: Literata; font-style: normal; font-weight: 400; font-display: swap; src: url('./literata-regular.ttf') format('truetype'); }
+@font-face { font-family: Onest; font-style: normal; font-weight: 400; font-display: swap; src: url('./onest-regular.ttf') format('truetype'); }
+.prezum-home .island-shell { width: calc(100% - 64px); max-width: 1400px; margin: 0 auto; }
+.prezum-home .island-specials { background: var(--prezum-background); }
+.prezum-home .island-section-head p { color: #b21e22; }
+.prezum-home .island-section-head em { display: block; font-style: normal; color: #686867; }
+.prezum-home .island-specials-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 48px; }
+.prezum-home .island-special { display: block; text-decoration: none; color: #242629; }
+.prezum-home .island-special figure { margin: 0 0 26px; aspect-ratio: 16 / 9; overflow: hidden; }
+.prezum-home .island-special img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.prezum-home .island-special:hover img { transform: scale(1.025); }
+.prezum-home .island-special p { color: #b21e22; }
+.prezum-home .island-special > span { display: block; }
+.prezum-home .island-special > b { display: block; border-top: 1px solid #d8d3cf; padding-top: 20px; color: #b21e22; transition: padding-left .25s; }
+.prezum-home .island-special:hover > b { padding-left: 4px; }
+.prezum-home .prezum-reveal { opacity: 0; transform: translate3d(0,24px,0); transition: opacity 760ms cubic-bezier(.22,1,.36,1), transform 760ms cubic-bezier(.22,1,.36,1); transition-delay: var(--reveal-delay,0ms); }
+.prezum-home .prezum-reveal.is-revealed { opacity: 1; transform: none; }
+.prezum-home .prezum-proof__header { align-items: end; gap: 32px; margin-bottom: var(--space-intro); }
+.prezum-home .prezum-proof__header h2 { max-width: 24ch; }
+.prezum-home .prezum-proof__header p { margin-bottom: var(--space-kicker); }
+.prezum-home .prezum-proof .prezum-lead { max-width: 66ch; margin-bottom: var(--space-content); }
+.prezum-home :is(.help-directions--audience,.home-specials) { padding-block: var(--space-section); }
+.prezum-home .help-directions--audience .help-directions__header { margin-bottom: var(--space-content); }
+.prezum-home .help-directions--audience .help-directions__header > div { margin-top: var(--space-intro); }
+.prezum-home .prezum-practice-card { height: auto; min-height: 420px; }
+.prezum-home .prezum-practice-card small { color: #fff; }
+.prezum-home .prezum-practice-card p { max-height: none; }
+.prezum-home .help-audience-row { min-height: 88px; }
+.prezum-home .help-audience-panel { grid-template-columns: minmax(0,.92fr) minmax(0,1.28fr); gap: 40px; }
+.prezum-home .help-audience-panel > * { min-width: 0; }
+.prezum-home .help-audience-row::after { font: var(--weight-body) var(--type-small)/var(--line-body) var(--font-ui); }
+.prezum-home .help-visual-card { min-height: 0; }
+.prezum-home .help-visual-card b { color: #fff; }
+.prezum-home [data-cookie-choice="essential"] { color: #b21e22 !important; background: transparent; }
+.prezum-home [data-cookie-choice="essential"]:hover { color: #fff !important; background: #b21e22; }
+@media (min-width:901px) {
+ .prezum-home .help-directions--audience { overflow: visible; }
+ .prezum-home .help-audience-panel { align-items: start; }
+ .prezum-home .help-audience-visuals {
+  position: sticky;
+  align-self: start;
+  height: min(640px, calc(100dvh - 64px));
+  min-height: 0;
+  top: max(32px, calc((100dvh - 640px) / 2));
+ }
+ .prezum-home .help-visual-card > div { width: 100%; max-width: none; padding: 32px; }
+ .prezum-home .help-visual-card { transition: opacity 250ms ease, transform 250ms ease; }
+}
+@media (min-width:901px) and (max-height:600px) {
+ .prezum-home .help-visual-card > div { padding: 20px 28px; }
+ .prezum-home .help-visual-card :is(span,b) { margin-top: 12px; }
+}
+.prezum-home .home-specials header { margin-bottom: var(--space-content); }
+.prezum-home .home-specials__grid > a { min-height: 0; }
+.prezum-home .home-specials__grid h3 { margin-bottom: var(--space-description); }
+.prezum-home .prezum-footer { padding: 64px 0 28px; }
+.prezum-home.prezum-home .prezum-contact { padding-block: 56px; }
+.prezum-home .prezum-contact > .prezum-shell { display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; }
+.prezum-home.prezum-home .prezum-contact h2 { width: 100%; max-width: 24ch; text-align: center; margin: 0; }
+.prezum-home.prezum-home .prezum-contact p { width: 100%; max-width: 56ch; margin: 0; text-align: center; }
+.prezum-home .prezum-contact .prezum-button { min-height: 48px; padding: 12px 28px; max-width: 100%; margin-top: 4px; }
+.prezum-home .prezum-footer > .prezum-shell:first-child { grid-template-columns: minmax(0,1.1fr) minmax(0,1fr) minmax(0,.8fr) minmax(0,1.5fr); gap: 36px; }
+.prezum-home .prezum-footer :is(a,address,.prezum-cookie-settings) { font: 500 18px/1.55 var(--font-ui); }
+.prezum-home .prezum-footer > .prezum-shell:first-child > div:first-child > a { font-size: 24px; line-height: 1.4; }
+.prezum-home .prezum-footer small { font: 400 16px/1.55 var(--font-ui); margin-top: 12px; }
+.prezum-home .prezum-foot-links { gap: 12px; padding-left: 24px; }
+.prezum-home .prezum-footer .prezum-copy { font: 400 15px/1.55 var(--font-ui); margin-top: 36px; }
+@media (max-width:1100px) {
+ .prezum-home .prezum-proof__header { display: block; }
+ .prezum-home .prezum-proof__header > a { display: inline-block; margin-top: 16px; }
+ .prezum-home .prezum-footer > .prezum-shell:first-child { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:820px) {
+ .prezum-home .island-shell { width: calc(100% - 40px); }
+ .prezum-home .island-specials-grid { grid-template-columns: 1fr; }
+ .prezum-home .prezum-practice-card { min-height: 360px; }
+ .prezum-home .prezum-practice-card--years { min-height: 300px; }
+ .prezum-home .help-visual-card { min-height: 480px; }
+ .prezum-home .prezum-footer { padding-top: 48px; }
+ .prezum-home .prezum-footer > .prezum-shell:first-child { gap: 28px; }
+ .prezum-home .prezum-footer :is(a,address,.prezum-cookie-settings) { font-size: 17px; }
+ .prezum-home .prezum-footer address { grid-column: 1 / -1; }
+}
+.prezum-home.prezum-home .prezum-media > .prezum-shell > h2 { max-width: 30ch; margin: 0 auto 40px; text-align: center; }
+.prezum-home .prezum-media .prezum-media-marquee { display: block; width: 100%; margin: 0 0 24px; padding: 32px 0; }
+.prezum-home .prezum-media-track { gap: 48px; animation-name: prezum-media-contained; }
+.prezum-home .prezum-media-logos { width: 1400px; height: 120px; }
+@keyframes prezum-media-contained { to { transform: translateX(calc(-50% - 24px)); } }
+.prezum-home .prezum-practice-card--years > div { justify-content: flex-start; padding: 36px; }
+.prezum-home.prezum-home .prezum-practice-card--years h3 { font: 400 30px/1.25 var(--font-editorial); margin: 12px 0 28px; }
+.prezum-home .prezum-practice-card--years > div > em { margin-top: auto; padding-top: 24px; font: 400 18px/1.5 var(--font-ui); }
+.prezum-home .prezum-practice-card--years > div > span { display: flex; align-items: center; justify-content: space-between; margin-top: 24px; padding-top: 18px; border-top: 1px solid #ffffff66; opacity: 1; transform: none; }
+.prezum-home .prezum-practice-card--years > div > span::after { content: '\2192'; font-size: 26px; }
+.prezum-home .prezum-practice-card--years p span { margin: 0; opacity: 1; transform: none; }
+@media (max-width:820px) {
+ .prezum-home.prezum-home .prezum-media > .prezum-shell > h2 { margin-bottom: 28px; }
+ .prezum-home .prezum-media-logos { width: 1000px; height: 86px; }
+ .prezum-home .prezum-practice-card--years > div { padding: 26px; }
+ .prezum-home.prezum-home .prezum-practice-card--years h3 { font-size: 26px; }
+}
+@media (max-width:420px) {
+ .prezum-home .prezum-footer > .prezum-shell:first-child { grid-template-columns: 1fr; }
+ .prezum-home .prezum-foot-links { border-left: 0; padding-left: 0; }
+}
+@media (prefers-reduced-motion:reduce) {
+ .prezum-home .help-visual-card { transition: none; }
+ .prezum-home .island-special :is(img,b) { transition: none; }
+ .prezum-home .prezum-reveal { opacity: 1; transform: none; transition: none; }
+}
+@media print {
+ .prezum-home .prezum-reveal { opacity: 1; transform: none; }
+}

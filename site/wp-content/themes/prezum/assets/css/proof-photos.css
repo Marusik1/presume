@@ -1,0 +1,7 @@
+.prezum-home .prezum-proof .prezum-practice-card{background-image:none!important;background-color:#25292c}
+.prezum-home .prezum-proof .prezum-practice-card>img.prezum-proof-photo{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;object-fit:cover;z-index:0;transition:transform .35s ease}
+.prezum-home .prezum-proof .prezum-practice-card::after{display:none}
+.prezum-home .prezum-proof .prezum-practice-card::before{z-index:1;pointer-events:none}
+.prezum-home .prezum-proof .prezum-practice-card>div{position:relative;z-index:2}
+.prezum-home .prezum-proof .prezum-practice-card:hover>img.prezum-proof-photo,.prezum-home .prezum-proof .prezum-practice-card:focus-visible>img.prezum-proof-photo{transform:scale(1.035)}
+@media(prefers-reduced-motion:reduce){.prezum-home .prezum-proof .prezum-practice-card>img.prezum-proof-photo{transition:none;transform:none}}

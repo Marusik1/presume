@@ -1,0 +1,12 @@
+
+.servicebrief{margin:32px auto;max-width:1120px;width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+.servicebrief .advice{border-top:1px solid #d6cec7;padding:32px 0;display:grid;grid-template-columns: minmax(0, .85fr) minmax(0,1.15fr);gap:10px 6%;align-items:start}
+.servicebrief .advice h2{margin:0;color:#282321;font:clamp(24px,2.1vw,34px)/1.2 Georgia,serif;grid-row:span 2}
+.servicebrief .advice p{font-size:17px;line-height:1.65;margin:0;color:#383330}
+.servicebrief .advice .basis{font-size:14px;color:#625b55}
+.servicebrief .basis a{color:#a4141a;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:780px){.servicebrief .advice{display:block;padding:24px 0}.servicebrief .advice h2{margin-bottom:16px}.servicebrief .advice .basis{margin-top:12px}.servicebrief .advice p{font-size:16px}}
+
+main .servicebrief .advice h2{font-size:clamp(23px,2.1vw,33px)!important;line-height:1.2!important;letter-spacing:normal}
+.servicebrief .advice{grid-template-rows:auto 1fr}
+.servicebrief .advice p{align-self:start}

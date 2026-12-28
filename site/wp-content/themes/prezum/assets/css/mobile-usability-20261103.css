@@ -1,0 +1,79 @@
+/* Mobile refinements. Desktop layout and editorial content are preserved. */
+.mobile-contact-bar,.mobile-menu-extras,.mobile-cookie-copy,.mobile-toc-return { display:none; }
+@media (max-width:800px) {
+ html { scroll-padding-top:20px; }
+ body.mobile-ui-ready { padding-bottom:calc(76px + env(safe-area-inset-bottom,0px)); }
+ .prezum-internal.prezum-internal :is(.service-page--direction,.service-situation) { width:100%;max-width:100%;padding-inline:20px;box-sizing:border-box; }
+ .prezum-internal.prezum-internal .direction-hero { gap:24px;padding-bottom:28px; }
+ .prezum-internal.prezum-internal .direction-services a { padding-inline:0;gap:10px; }
+ .direction-services b { min-width:0; }
+ .prezum-internal.prezum-internal .direction-hero h1,.prezum-internal.prezum-internal .service-situation h1 { font-size:34px;line-height:1.16; }
+ .mobile-service-intro-actions { display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px; }
+ .mobile-service-intro-actions a,.mobile-service-intro-actions button { display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 8px;border:1px solid #ae1d22;background:#ae1d22;color:#fff;font:600 14px/1.3 Arial,sans-serif;text-decoration:none;text-align:center;box-sizing:border-box;cursor:pointer; }
+ .mobile-service-intro-actions a { background:transparent;color:#a51d22; }
+ .prezum-header,.internal-header { position:relative;z-index:1001!important;height:68px!important;padding:0!important;border:0!important; }
+ .prezum-header .prezum-top,.internal-header .internal-header__top { height:68px;min-height:68px;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;box-sizing:border-box;width:100%;max-width:none; }
+ .prezum-header .prezum-logo,.internal-header .internal-logo { width:190px;max-width:calc(100% - 100px);flex:0 1 190px; }
+ .prezum-header .prezum-logo img,.internal-header .internal-logo img { display:block;width:100%;height:auto;max-height:none; }
+ .prezum-header .prezum-head-actions,.internal-header :is(.internal-phone,.internal-header__top > .internal-button,.internal-lang) { display:none!important; }
+ .prezum-header .prezum-menu-toggle,.internal-header .internal-menu-toggle { display:flex!important;align-items:center;justify-content:center;min-width:88px;width:auto!important;height:44px;margin:0;padding:8px 10px;border:1px solid #d8d0ca;border-radius:3px;background:#fff;color:#202020;font:500 14px/1 Arial,sans-serif;cursor:pointer;white-space:nowrap!important; }
+ .prezum-header .prezum-nav,.internal-header .internal-nav { display:none!important; }
+ html.mobile-menu-active { overflow:hidden; }
+ html.mobile-menu-active body { overflow:hidden; }
+ html.mobile-menu-active :is(.prezum-header,.internal-header) { position:fixed;inset:0 0 auto;background:#fff; }
+ html.mobile-menu-active .mobile-unified-nav { display:block!important;position:fixed!important;inset:68px 0 0!important;height:calc(100dvh - 68px)!important;overflow-y:auto;overscroll-behavior:contain;background:#fff;border-top:1px solid #e1dad5;padding:14px 20px calc(24px + env(safe-area-inset-bottom,0px));box-sizing:border-box;max-height:calc(100dvh - 68px); }
+ .mobile-unified-nav > :is(.prezum-shell,.internal-shell) { display:flex!important;flex-direction:column;gap:0;max-width:none;width:100%;height:auto!important;padding:0!important;margin:0!important; }
+ .mobile-unified-nav > div > a { display:flex!important;position:static!important;align-items:center;width:100%;min-height:48px!important;height:auto!important;margin:0!important;padding:10px 0!important;border:0;border-bottom:1px solid #eee8e3;box-sizing:border-box;color:#282828;font:400 17px/1.4 Arial,sans-serif;text-decoration:none; }
+ .mobile-unified-nav > div > a:is(.active,.is-active) { color:#a51d22; }
+ .mobile-menu-extras { display:grid;gap:12px;margin-top:22px;padding-bottom:8px; }
+ .mobile-menu-extras > a,.mobile-menu-extras > button { display:flex;align-items:center;justify-content:center;min-height:48px;padding:12px;border:1px solid #a51d22;background:#a51d22;color:#fff;font:600 16px/1.4 Arial,sans-serif;text-decoration:none;cursor:pointer; }
+ .mobile-menu-extras > a { background:#fff;color:#a51d22; }
+ .mobile-menu-languages { display:flex;gap:20px;align-items:center;margin-top:4px; }
+ .mobile-menu-languages a { display:flex;align-items:center;min-height:44px;color:#555;text-decoration:none;font:500 15px/1.4 Arial,sans-serif; }
+ .mobile-menu-languages a:is(.active,.is-active) { color:#a51d22;text-decoration:underline;text-underline-offset:5px; }
+ .mobile-contact-bar { position:fixed;z-index:950;inset:auto 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid #ded6d0;background:#faf8f5;box-shadow:0 -3px 16px #00000009; }
+ .mobile-contact-bar a,.mobile-contact-bar button { display:flex;justify-content:center;align-items:center;min-height:46px;padding:10px 6px;border:1px solid #a51d22;border-radius:3px;background:#a51d22;color:#fff;font:600 14px/1.3 Arial,sans-serif;text-decoration:none;box-sizing:border-box;cursor:pointer; }
+ .mobile-contact-bar a { background:transparent;color:#a51d22; }
+ html.mobile-ui-covered .mobile-contact-bar,html.mobile-menu-active .mobile-contact-bar,html.mobile-keyboard-active .mobile-contact-bar { display:none!important; }
+ body.mobile-ui-ready .prezum-chat { display:none!important; }
+ .cookie-banner { position:fixed!important;z-index:1200!important;inset:auto 12px 12px!important;width:auto!important;max-width:none!important;padding:16px!important;margin:0!important;background:#faf8f5!important;border:1px solid #d8d0ca;box-shadow:0 4px 24px #0002;box-sizing:border-box; }
+ .cookie-banner[hidden] { display:none!important; }
+ .cookie-banner h2,.cookie-banner > p:not(.mobile-cookie-copy) { display:none!important; }
+ .cookie-banner .mobile-cookie-copy { display:block;margin:0 0 8px!important;color:#4d4a47;font:400 14px/1.45 Arial,sans-serif!important; }
+ .cookie-banner > a { display:inline-block;margin-bottom:12px;color:#a51d22!important;font:400 13px/1.4 Arial,sans-serif;text-decoration:underline;text-underline-offset:3px; }
+ .cookie-banner > div { display:grid!important;grid-template-columns:1fr 1fr;gap:8px; }
+ .cookie-banner [data-cookie-choice] { display:flex!important;align-items:center;justify-content:center;width:100%;min-height:46px;height:auto!important;margin:0!important;padding:9px 6px!important;font:600 12px/1.35 Arial,sans-serif!important;white-space:normal!important;box-sizing:border-box;border:1px solid #a51d22!important;border-radius:3px;background:#a51d22!important;color:#fff!important;text-align:center; }
+ .cookie-banner [data-cookie-choice=essential] { background:transparent!important;color:#a51d22!important; }
+ .prezum-internal.prezum-internal .material-article h1 { font-size:32px;line-height:1.14;text-wrap:pretty; }
+ .prezum-internal.prezum-internal .material-article__crumbs { margin-bottom:24px;font-size:12px;gap:6px;line-height:1.5; }
+ .prezum-internal.prezum-internal .material-article__hero { gap:24px; }
+ .prezum-internal.prezum-internal .material-article__hero > div > div { font-size:16px;line-height:1.6; }
+ .prezum-internal.prezum-internal .material-article__hero > div > span { margin:20px 0; }
+ .material-article__hero dl { margin-top:18px;gap:12px 20px;font-size:13px; }
+ .prezum-internal.prezum-internal .material-article__hero > .material-article__summary { margin:0;padding:20px 0;border-block:1px solid #d9d4cf;background:transparent;font:400 16px/1.6 Arial,sans-serif;color:#3f3b37; }
+ .prezum-internal.prezum-internal .material-article__hero > .material-article__summary h2 { margin:0 0 12px;font:400 25px/1.3 Georgia,serif; }
+ .material-article__hero > .material-article__summary p { margin:0; }
+ .prezum-internal.prezum-internal .material-article__toc { display:block!important;position:static;max-height:none;overflow:visible;padding:0;border:0;margin:0; }
+ .material-article__toc summary { display:list-item;min-height:44px;padding:12px 0;cursor:pointer;font:600 15px/1.4 Arial,sans-serif;color:#a51d22;margin:0!important; }
+ .material-article__toc details[open] nav { display:grid;gap:0;padding-bottom:8px; }
+ .material-article__toc details:not([open]) > nav { display:none; }
+ .material-article__toc nav a { display:flex;align-items:center;min-height:44px;padding:10px 0!important;border-bottom:1px solid #e6dfd9;font:400 14px/1.5 Arial,sans-serif!important;text-decoration:none;color:#444; }
+ .prezum-internal.prezum-internal .material-article__content :is(p,li) { font-size:16px;line-height:1.65; }
+ .prezum-internal.prezum-internal .material-article__layout { margin-top:28px; }
+ .mobile-toc-return { display:inline-flex;align-items:center;min-height:44px;margin:24px 0;color:#a51d22;font:400 14px/1.4 Arial,sans-serif;text-decoration:underline;text-underline-offset:3px; }
+ .prezum-contact-panel { max-height:calc(100dvh - 24px)!important;overflow:auto;overscroll-behavior:contain; }
+ .prezum-contact-panel :is(input,textarea,select) { font-size:16px!important; }
+ .prezum-contact-panel.mobile-request-mode :is(.prezum-contact-actions,.prezum-contact-details,.prezum-form-toggle,.prezum-request-form > h3) { display:none!important; }
+ .prezum-contact-panel.mobile-request-mode .prezum-contact-panel__note { margin-bottom:16px;padding-block:12px; }
+ .prezum-contact-panel.mobile-request-mode .prezum-contact-panel__note span { font-size:14px;line-height:1.5; }
+ .prezum-internal.prezum-internal .prezum-hero,.prezum-hero { min-height:600px; }
+ .prezum-hero .prezum-shell { padding-top:160px;padding-bottom:36px;min-height:600px;box-sizing:border-box;display:flex;align-items:flex-end; }
+ .prezum-hero .prezum-hero-copy { padding-top:0; }
+}
+@media(min-width:801px) { .mobile-service-intro-actions { display:none; } }
+@media(max-width:350px) {
+ .prezum-internal.prezum-internal :is(.service-page--direction,.service-situation) { padding-inline:18px; }
+ .prezum-internal.prezum-internal .material-article h1 { font-size:30px; }
+ .cookie-banner { padding:12px!important; }
+}
+@media print { .mobile-contact-bar,.mobile-menu-extras,.mobile-service-intro-actions,.mobile-toc-return { display:none!important; } body.mobile-ui-ready { padding-bottom:0; } }

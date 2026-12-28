@@ -1,0 +1,7 @@
+/* The logo file is 381 x 88; preserve its natural aspect ratio. */
+.prezum-home .prezum-logo img,
+.prezum-home .prezum-footer img[src*="/logo."],
+.prezum-internal .internal-logo img,
+.prezum-internal .internal-footer img[src*="/logo."] { height: auto; aspect-ratio: 381 / 88; }
+.prezum-home .prezum-hero { background-image: url('../images/home/courtroom.webp'); }
+@media(max-width:800px) { .prezum-home .prezum-hero { background-image: url('../images/home/courtroom-mobile.webp'); } }

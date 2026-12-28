@@ -1,0 +1,12 @@
+@font-face{font-family:L;src:url(/visual/literata-regular.ttf)}
+.demo-panel[hidden]{display:none!important}
+body .demo-panel{position:fixed;z-index:99998;background:#fff;left:0;right:0;padding:30px max(5%,calc(50% - 580px));box-shadow:0 15px 25px #211e1d22;max-height:70vh;overflow:auto;text-align:left}
+.demo-panel .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+body .demo-panel h3,body .demo-panel h3 a{font:22px L,Georgia!important;color:#221f1c!important;margin:0 0 12px!important;padding:0!important}
+body .demo-panel a{font:16px/1.45 Arial!important;color:#292522!important;display:block!important;padding:7px 0!important;text-shadow:none!important;text-decoration:none!important}
+body .demo-panel>a,body .demo-panel a:hover{color:#a12023!important}
+body .demo-panel>a{border-top:1px solid #dfd6ce;margin-top:12px;padding-top:16px!important}
+header a[aria-expanded]:after{content:' ⌄';font-size:12px}
+#status{scroll-margin-top:135px;margin:40px auto;padding:32px;background:#eee9e4}#status h2{font:30px L,Georgia;margin-bottom:12px}#status a{color:#a12023}
+#experience,#specialists{display:block;width:100%;max-width:100%}
+@media(max-width:950px){body .demo-panel{position:static;width:100%;padding:14px;max-height:48vh;box-shadow:none;background:#f6f1ec;flex-basis:100%}.demo-panel .grid{display:block}body .demo-panel h3{margin-top:12px!important}body .demo-panel a:after{display:none!important}}

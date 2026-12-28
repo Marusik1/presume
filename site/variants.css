@@ -1,0 +1,30 @@
+
+.serviceguide .chooser,.aud{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.serviceguide .chooser a,.aud button{font:15px Arial;color:#4e4845;background:transparent;padding:10px 16px;border:1px solid #d5ccc8;text-decoration:none;cursor:pointer}
+.serviceguide .chooser .chosen{color:white;background:#312d2b}
+.aud button{border:0;border-bottom:2px solid transparent;padding:12px 0;margin-right:22px;font-size:17px}
+.aud button[aria-pressed=true]{color:#a11c21;border-color:currentColor}
+.serviceguide .lawgrid [hidden]{display:none}
+.lawgrid,.situ{margin-bottom:28px}
+.lawgrid summary,.lawgrid h3,.serviceguide .subguide{font:clamp(24px,2.1vw,36px)/1.16 Georgia,serif;color:#302b29;margin:0}
+.lawgrid summary{display:flex;align-items:center;gap:24px;padding:20px 0;cursor:pointer;list-style:none}
+.lawgrid summary::-webkit-details-marker{display:none}
+.lawgrid summary:after{content:'+';margin-left:auto;color:#ae1e24}
+.lawgrid details[open] summary:after{content:'−'}
+.lawgrid details[open] summary,.lawgrid summary:hover{color:#a31920}
+.lawgrid details,.lawgrid article,.situ a{border-top:1px solid #d3cac5}
+.lawgrid details div,.situ,.modeb,.modec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%}
+.lawgrid details div{padding:0 40px 24px}
+.serviceguide .lawgrid a,.serviceguide .situ a{color:#3a3330;text-decoration:none;display:block;font:17px/1.45 Arial;padding:9px 0}
+.serviceguide .lawgrid a:last-child,.serviceguide .lawgrid a:hover,.serviceguide .situ a:hover{color:#ac1921}
+.modeb{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 4%}
+.modeb article{padding:20px 0;background:none}
+.modeb h3 small{display:block;margin-bottom:14px}
+.modeb h3{margin-bottom:15px}
+.serviceguide .situ a{font:clamp(21px,1.7vw,29px)/1.25 Georgia,serif;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0}
+.situ a:after{content:'↗';font:20px Arial;color:#a61720}
+.serviceguide .subguide{margin:50px 0 16px}
+.modec details div{display:block}
+@media(max-width:900px){.modeb{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.serviceguide .chooser{display:grid;grid-template-columns:1fr 1fr}.serviceguide .chooser a{padding:10px;text-align:center;font-size:14px}.aud{gap:12px;margin-bottom:16px}.aud button{font-size:14px;margin:0;padding:8px 0}.lawgrid,.situ,.lawgrid details div{grid-template-columns:1fr}.lawgrid summary{font-size:21px;gap:12px}.lawgrid details div{padding:0 0 20px 26px}.serviceguide .situ a{padding:15px 0;font-size:20px}.serviceguide .lawgrid a{font-size:16px}}
+@media(min-width:701px){.modec{display:block;columns:2;column-gap:5%}.modec details{break-inside:avoid}}

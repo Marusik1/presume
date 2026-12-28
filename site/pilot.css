@@ -1,0 +1,29 @@
+body main.pilot{width:min(90%,1170px);margin:0 auto;padding:40px 0 95px;font:17px/1.6 Arial;color:#292422;--line:1px solid #dcd5cf;--red:#a01a20}
+.pilot nav,.pilot small,.pilot p.law{font-size:14px;color:#625b56}
+.pilot small{letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.pilot a,.pilot .law a{color:var(--red);text-decoration:underline;text-underline-offset:4px}
+.pilot nav a{color:inherit;text-decoration:none}
+.pilot .top,.pilot section,.pilot .three{display:grid;grid-template-columns:1.12fr 1fr;gap:5%;align-items:center;padding:44px 0}
+.pilot section{grid-template-columns:35% 1fr;align-items:start;border-top:var(--line)}
+.pilot .three{grid-template-columns:repeat(3,1fr);align-items:start;padding:10px 0}
+.pilot h1,.pilot h2,.pilot h3{font:normal clamp(38px,4vw,60px)/1.14 L,Georgia;letter-spacing:-.03em;margin:15px 0 24px;color:#251f1e;overflow-wrap:anywhere}
+.pilot h2{font-size:clamp(28px,2.6vw,39px);margin-top:0}
+.pilot h3{font-size:24px;margin:6px 0 14px}
+.pilot h1:after,.pilot h2:after,.pilot h3:after{display:none!important}
+.pilot p{font:inherit;margin:0 0 22px}
+.pilot img{width:100%;height:390px;object-fit:cover}
+.pilot button{font:600 16px Arial;color:white;background:var(--red);border:none;cursor:pointer;padding:16px 23px}
+.pilot button:hover{background:#76141a}
+.pilot .sample,.pilot .warn{padding:clamp(20px,3vw,42px);background:#eee9e3;margin:0 0 36px}
+.pilot .top .sample{margin:0;font-size:15px}
+.pilot .sample small{display:block;margin-bottom:16px}
+.pilot .warn{border-left:3px solid var(--red);font-size:18px}
+.pilot label,.pilot summary,.pilot .other a{display:block;cursor:pointer;border-top:var(--line);padding:16px 0}
+.pilot input{accent-color:var(--red);width:18px;height:18px;margin-right:12px}
+.pilot summary{color:#771820;font-weight:bold}
+.pilot summary:after{content:'+';float:right}
+.pilot details[open] summary:after{content:'−'}
+.pilot select{font:16px Arial;padding:12px;width:100%;background:#fff;border:var(--line);margin-bottom:20px}
+.pilot output{display:block;color:var(--red);font:36px L,Georgia;border-top:var(--line);padding:14px 0}
+.pilot .sample b{display:block;font-size:19px}
+@media(max-width:850px){.pilot .top,.pilot section,.pilot .three{grid-template-columns:100%;gap:16px;padding:24px 0}.pilot img{height:235px}.pilot h1{font-size:clamp(30px,8vw,42px)}body main.pilot{font-size:16px;padding-top:22px}.pilot h2{margin-bottom:10px}.pilot .warn{font-size:16px}}

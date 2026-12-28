@@ -1,0 +1,17 @@
+.serviceguide{padding-block:64px;color:#292524}
+.serviceguide h2{margin-bottom:36px}
+.guidegrid{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin-bottom:28px}
+.branch{border-top:1px solid #d6ceca}
+.branch summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:20px;padding:17px 4px;font:clamp(20px,1.65vw,28px)/1.22 Georgia,serif}
+.branch summary::-webkit-details-marker{display:none}
+.branch summary:after{content:'↗';margin-left:auto;font:18px Arial}
+.serviceguide small{font:13px Arial;color:#af1c20;letter-spacing:.06em}
+.guidegrid aside{position:sticky;top:max(110px,calc(50vh - 220px));align-self:start;background:#302c2a;color:white;padding:clamp(24px,3vw,54px);max-height:calc(100vh - 130px);overflow:auto}
+.guidegrid aside small{color:#edb5aa;text-transform:uppercase}
+.serviceguide .branchbody h3{color:inherit;font:clamp(28px,2.7vw,46px)/1.12 Georgia,serif;margin:20px 0 32px}
+.serviceguide .branchbody a{display:block;color:inherit;padding:15px 0;border-top:1px solid #988c834d;font:17px/1.4 Arial;text-decoration:none}
+.serviceguide .branchbody a:hover{text-decoration:underline}
+.serviceguide .branchbody a:last-child{color:#ffbcb4;margin-top:12px}
+@media(min-width:901px){.branch .branchbody{display:none}.branch.selected summary{color:#af1c20}}
+@media(max-width:900px){.guidegrid{display:block}.guidegrid aside,.branchbody small,.branchbody h3{display:none}.branch summary{gap:12px}.branch summary:after{content:'+'}.branch[open] summary:after{content:'−'}.serviceguide .branchbody a:last-child,.branch[open] summary{color:#ae181b}.branchbody{padding-left:32px}.serviceguide{padding-block:36px}}
+.serviceguide h2{font:clamp(30px,3.8vw,56px)/1.12 Georgia,serif;scroll-margin-top:115px}.serviceguide{scroll-margin-top:108px}

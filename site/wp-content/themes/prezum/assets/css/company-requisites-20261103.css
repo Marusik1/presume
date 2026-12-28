@@ -1,0 +1,19 @@
+/* Company details supplied by the site owner, 03.11.2026. */
+.company-requisites{font-family:Arial,sans-serif;overflow-wrap:anywhere}
+.company-requisites--footer{border-top:1px solid rgba(255,255,255,.16);margin-top:24px}
+.prezum-footer .company-requisites--footer .company-requisites__inner,.internal-footer .company-requisites--footer .company-requisites__inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 32px;padding-top:20px;padding-bottom:20px;color:#ddd8d3}
+.company-requisites--footer .company-requisites__name{margin:0;max-width:48ch;font-size:12px;line-height:1.6;letter-spacing:.02em}
+.company-requisites--footer dl{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0;font-size:12px;line-height:1.6}
+.company-requisites--footer dl>div{display:flex;gap:7px;align-items:baseline}
+.company-requisites dt,.company-requisites dd{margin:0}
+.company-requisites--footer dt{color:inherit;opacity:.85}
+.company-requisites dd{font-variant-numeric:tabular-nums}
+.company-requisites--footer dd{white-space:nowrap}
+.contacts-page .company-requisites--contacts{grid-column:1/-1;width:100%;margin:12px 0 0;padding:32px 0;border-top:1px solid #d9d4cf;border-bottom:1px solid #d9d4cf;color:#292724}
+.company-requisites--contacts.site-reveal{opacity:1!important;transform:none!important;transition:none!important}
+.company-requisites--contacts h2{margin:0 0 24px;font:400 30px/1.25 Georgia,serif}
+.company-requisites--contacts dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;margin:0}
+.company-requisites--contacts .company-requisites__legal-name{grid-column:1/-1}
+.company-requisites--contacts dt{margin:0 0 7px;color:#68615d;font:400 13px/1.5 Arial,sans-serif}
+.company-requisites--contacts dd{font:400 17px/1.6 Arial,sans-serif;max-width:64ch}
+@media(max-width:600px){.prezum-footer .company-requisites--footer .company-requisites__inner,.internal-footer .company-requisites--footer .company-requisites__inner{align-items:flex-start;gap:12px}.company-requisites--footer dl{gap:6px 20px}.company-requisites--contacts h2{font-size:26px}.company-requisites--contacts dl{gap:20px}.company-requisites--contacts dd{font-size:16px}}
